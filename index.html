@@ -1,0 +1,1765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Osome Google Ads — Feb vs Mar 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0b0d12;
+  --s1: #111419;
+  --s2: #181c24;
+  --border: rgba(255,255,255,0.07);
+  --text: #dde1ea;
+  --muted: #7a839a;
+  --faint: #3a4155;
+  --accent: #4f7df3;
+  --green: #34d399;
+  --red: #f87171;
+  --amber: #fbbf24;
+  --purple: #a78bfa;
+  --teal: #2dd4bf;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;font-size:14px;line-height:1.6}
+.shell{max-width:1320px;margin:0 auto;padding:40px 28px 100px}
+
+.hdr{display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:40px;flex-wrap:wrap;gap:16px}
+.hdr h1{font-family:'DM Serif Display',serif;font-size:34px;font-weight:400;color:#fff;letter-spacing:-.5px}
+.hdr p{color:var(--muted);font-size:13px;margin-top:5px}
+.hdr-right{display:flex;gap:8px;align-items:center}
+.period{padding:6px 14px;border-radius:20px;font-size:12px;font-weight:500}
+.p-feb{background:rgba(79,125,243,.12);color:var(--accent);border:1px solid rgba(79,125,243,.25)}
+.p-mar{background:rgba(52,211,153,.12);color:var(--green);border:1px solid rgba(52,211,153,.25)}
+
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:36px}
+.kpi{background:var(--s1);border:1px solid var(--border);border-radius:14px;padding:22px 24px;position:relative;overflow:hidden}
+.kpi::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--kpi-c,var(--accent))}
+.kpi-lbl{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:var(--muted);margin-bottom:12px}
+.kpi-row{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.kpi-main{font-family:'DM Serif Display',serif;font-size:32px;color:#fff;letter-spacing:-.5px}
+.kpi-badge{font-size:12px;font-weight:600;padding:3px 10px;border-radius:6px}
+.kpi-badge.up{background:rgba(52,211,153,.12);color:var(--green)}
+.kpi-badge.info{background:rgba(79,125,243,.12);color:var(--accent)}
+.kpi-sub{margin-top:8px;font-size:12px;color:var(--muted);display:flex;gap:14px;flex-wrap:wrap}
+.dot{width:6px;height:6px;border-radius:50%;display:inline-block;margin-right:4px;vertical-align:middle}
+
+.insight{border-radius:10px;padding:14px 18px;font-size:13px;line-height:1.7;margin-bottom:20px}
+.insight .i-lbl{font-size:10px;text-transform:uppercase;letter-spacing:1.2px;font-weight:700;margin-bottom:6px}
+.i-blue{background:rgba(79,125,243,.06);border:1px solid rgba(79,125,243,.18);border-left:3px solid var(--accent)}
+.i-blue .i-lbl{color:var(--accent)}
+.i-amber{background:rgba(251,191,36,.05);border:1px solid rgba(251,191,36,.18);border-left:3px solid var(--amber)}
+.i-amber .i-lbl{color:var(--amber)}
+.i-green{background:rgba(52,211,153,.05);border:1px solid rgba(52,211,153,.18);border-left:3px solid var(--green)}
+.i-green .i-lbl{color:var(--green)}
+.i-red{background:rgba(248,113,113,.05);border:1px solid rgba(248,113,113,.15);border-left:3px solid var(--red)}
+.i-red .i-lbl{color:var(--red)}
+
+.sec{margin-bottom:48px}
+.sec-hdr{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:18px;flex-wrap:wrap;gap:12px}
+.sec-title{font-family:'DM Serif Display',serif;font-size:22px;font-weight:400;color:#fff}
+.sec-sub{font-size:12px;color:var(--muted);margin-top:3px}
+
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab{padding:6px 14px;border-radius:20px;cursor:pointer;font-size:12px;font-weight:500;border:1px solid var(--border);color:var(--muted);background:transparent;transition:all .15s;font-family:'DM Sans',sans-serif}
+.tab:hover{border-color:var(--accent);color:var(--accent)}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+.card{background:var(--s1);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:14px}
+
+.tbl-wrap{overflow-x:auto;max-height:420px;overflow-y:auto}
+.tbl-wrap::-webkit-scrollbar{width:4px;height:4px}
+.tbl-wrap::-webkit-scrollbar-thumb{background:var(--faint);border-radius:2px}
+table{width:100%;border-collapse:collapse}
+th{padding:10px 16px;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);border-bottom:1px solid var(--border);font-weight:500;position:sticky;top:0;background:var(--s1);z-index:1}
+td{padding:11px 16px;border-bottom:1px solid rgba(255,255,255,.04);font-size:13px;vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:rgba(255,255,255,.018)}
+.tr{text-align:right}.tc{text-align:center}
+
+.pill{display:inline-block;padding:2px 9px;border-radius:8px;font-size:11px;font-weight:500;white-space:nowrap}
+.p-brand{background:rgba(167,139,250,.12);color:#c4b5fd}
+.p-incorp{background:rgba(79,125,243,.12);color:#93b4f8}
+.p-sec{background:rgba(52,211,153,.12);color:var(--green)}
+.p-comp{background:rgba(251,191,36,.12);color:var(--amber)}
+.p-acc{background:rgba(240,171,252,.12);color:#e879f9}
+.p-indo{background:rgba(45,212,191,.12);color:var(--teal)}
+
+.delta{display:inline-flex;align-items:center;gap:3px;font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.d-up{background:rgba(52,211,153,.1);color:var(--green)}
+.d-dn{background:rgba(248,113,113,.1);color:var(--red)}
+.d-fl{background:rgba(255,255,255,.05);color:var(--muted)}
+.d-new{background:rgba(79,125,243,.12);color:var(--accent)}
+
+.tag{display:inline-block;padding:1px 7px;border-radius:4px;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
+.tag-new{background:rgba(79,125,243,.15);color:var(--accent)}
+.tag-warn{background:rgba(248,113,113,.12);color:var(--red)}
+.tag-ok{background:rgba(255,255,255,.06);color:var(--muted)}
+
+.kw-mono{font-family:'Courier New',monospace;font-size:12px;max-width:280px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.camp-sm{font-size:11px;color:var(--muted);max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-top:1px}
+.cpa-g{color:var(--green)}.cpa-m{color:var(--amber)}.cpa-b{color:var(--red)}
+
+.subsec-lbl{font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:700;padding-left:2px;margin-bottom:8px;margin-top:28px}
+.lbl-green{color:var(--green)}.lbl-red{color:var(--red)}.lbl-amber{color:var(--amber)}.lbl-blue{color:var(--accent)}
+
+.bar-track{flex:1;background:rgba(255,255,255,.05);border-radius:4px;height:7px;max-width:160px;overflow:hidden}
+.bar-fill{height:100%;border-radius:4px;background:var(--accent)}
+
+@media(max-width:900px){.kpi-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.kpi-grid{grid-template-columns:1fr};.shell{padding:20px 16px 80px}}
+</style>
+
+  <!-- File parsing libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+</head>
+<body>
+<!-- UPLOAD SCREEN -->
+<div id="uploadScreen" style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px;background:var(--bg)">
+  <div style="width:100%;max-width:560px">
+    <div style="text-align:center;margin-bottom:40px">
+      <div style="display:inline-block;background:rgba(79,125,243,.1);border:1px solid rgba(79,125,243,.2);border-radius:12px;padding:10px 20px;font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:var(--accent);font-weight:700;margin-bottom:20px">Osome · Google Ads</div>
+      <h1 style="font-family:'DM Serif Display',serif;font-size:36px;font-weight:400;color:#fff;letter-spacing:-.5px;margin-bottom:10px">MoM Performance Report</h1>
+      <p style="color:var(--muted);font-size:14px;line-height:1.7">Upload your 3 source files to generate the full dashboard.<br>All processing happens in your browser — no data leaves your device.</p>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:28px">
+      <!-- File 1 -->
+      <div class="upload-zone" id="zone1" onclick="document.getElementById('file1').click()" ondragover="event.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDrop(event,'file1')">
+        <input type="file" id="file1" accept=".xlsx" style="display:none" onchange="handleFile(this,'file1','xlsx')">
+        <div class="uz-icon">📊</div>
+        <div class="uz-main">
+          <div class="uz-title">Keyword Report</div>
+          <div class="uz-sub" id="file1label">SG_Keyword_Report.xlsx · Feb &amp; Mar sheets</div>
+        </div>
+        <div class="uz-check" id="check1">✓</div>
+      </div>
+
+      <!-- File 2 -->
+      <div class="upload-zone" id="zone2" onclick="document.getElementById('file2').click()" ondragover="event.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDrop(event,'file2')">
+        <input type="file" id="file2" accept=".csv" style="display:none" onchange="handleFile(this,'file2','csv')">
+        <div class="uz-icon">📋</div>
+        <div class="uz-main">
+          <div class="uz-title">Previous Period CPL</div>
+          <div class="uz-sub" id="file2label">CPL_per_Campaign_prev.csv</div>
+        </div>
+        <div class="uz-check" id="check2">✓</div>
+      </div>
+
+      <!-- File 3 -->
+      <div class="upload-zone" id="zone3" onclick="document.getElementById('file3').click()" ondragover="event.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDrop(event,'file3')">
+        <input type="file" id="file3" accept=".csv" style="display:none" onchange="handleFile(this,'file3','csv')">
+        <div class="uz-icon">📋</div>
+        <div class="uz-main">
+          <div class="uz-title">Current Period CPL</div>
+          <div class="uz-sub" id="file3label">CPL_per_Campaign_current.csv</div>
+        </div>
+        <div class="uz-check" id="check3">✓</div>
+      </div>
+    </div>
+
+    <button id="generateBtn" onclick="generateReport()" disabled style="width:100%;padding:16px;border-radius:12px;border:none;background:var(--accent);color:#fff;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:600;cursor:not-allowed;opacity:.4;transition:all .2s;letter-spacing:.2px">
+      Generate Report
+    </button>
+    <p id="uploadStatus" style="text-align:center;font-size:12px;color:var(--muted);margin-top:12px;min-height:18px"></p>
+  </div>
+</div>
+
+<!-- PROCESSING OVERLAY -->
+<div id="processingOverlay" style="display:none;position:fixed;inset:0;background:var(--bg);z-index:9999;align-items:center;justify-content:center;flex-direction:column;gap:20px">
+  <div style="width:48px;height:48px;border:3px solid rgba(79,125,243,.2);border-top-color:var(--accent);border-radius:50%;animation:spin 0.8s linear infinite"></div>
+  <div style="font-family:'DM Serif Display',serif;font-size:22px;color:#fff">Building your report…</div>
+  <div id="processingStep" style="font-size:13px;color:var(--muted)">Parsing keyword data…</div>
+  <style>@keyframes spin{to{transform:rotate(360deg)}}</style>
+</div>
+
+<!-- RESET BUTTON (hidden until report is shown) -->
+<div id="resetBar" style="display:none;position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,13,18,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--border);padding:10px 24px;display:none;align-items:center;justify-content:space-between">
+  <span style="font-size:12px;color:var(--muted)">Osome Google Ads · MoM Report</span>
+  <button onclick="resetToUpload()" style="background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--text);padding:6px 16px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:12px;cursor:pointer">↑ Upload New Files</button>
+</div>
+
+<style>
+.upload-zone{display:flex;align-items:center;gap:16px;background:var(--s1);border:1px solid var(--border);border-radius:12px;padding:18px 20px;cursor:pointer;transition:all .15s;user-select:none}
+.upload-zone:hover,.upload-zone.drag-over{border-color:var(--accent);background:rgba(79,125,243,.05)}
+.upload-zone.done{border-color:rgba(52,211,153,.3);background:rgba(52,211,153,.04)}
+.uz-icon{font-size:24px;flex-shrink:0}
+.uz-main{flex:1}
+.uz-title{font-size:14px;font-weight:600;color:var(--text);margin-bottom:2px}
+.uz-sub{font-size:12px;color:var(--muted)}
+.uz-check{font-size:18px;color:var(--green);opacity:0;transition:opacity .2s;flex-shrink:0}
+.upload-zone.done .uz-check{opacity:1}
+.upload-zone.done .uz-sub{color:var(--green)}
+</style>
+
+<div id="dashboardContent" style="display:none">
+<div class="shell">
+
+<div class="hdr">
+  <div>
+    <h1>Google Ads · MoM Report</h1>
+    <p>Osome Singapore · February vs March 2026 · All figures in USD</p>
+  </div>
+  <div class="hdr-right">
+    <span class="period p-feb">Feb 1–28</span>
+    <span style="color:var(--faint);font-size:16px">→</span>
+    <span class="period p-mar">Mar 1–31</span>
+  </div>
+</div>
+
+<!-- KPI ROW -->
+<div class="kpi-grid">
+  <div class="kpi" style="--kpi-c:var(--accent)">
+    <div class="kpi-lbl">Total Spend</div>
+    <div class="kpi-row"><div class="kpi-main">$150K</div><div class="kpi-badge up">↑ +85%</div></div>
+    <div class="kpi-sub">
+      <span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb $81,024</span>
+      <span><span class="dot" style="background:var(--accent)"></span>Mar $150,039</span>
+    </div>
+  </div>
+  <div class="kpi" style="--kpi-c:var(--green)">
+    <div class="kpi-lbl">Total Campaigns</div>
+    <div class="kpi-row"><div class="kpi-main">32</div><div class="kpi-badge up">↑ +28%</div></div>
+    <div class="kpi-sub">
+      <span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb 25</span>
+      <span><span class="dot" style="background:var(--green)"></span>Mar 32</span>
+      <span>+7 new · 0 paused</span>
+    </div>
+  </div>
+  <div class="kpi" style="--kpi-c:var(--purple)">
+    <div class="kpi-lbl">Active Keywords</div>
+    <div class="kpi-row"><div class="kpi-main">565</div><div class="kpi-badge up">↑ +8.2%</div></div>
+    <div class="kpi-sub">
+      <span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb 522</span>
+      <span><span class="dot" style="background:var(--purple)"></span>Mar 565</span>
+      <span>+298 new · −118 paused</span>
+    </div>
+  </div>
+</div>
+
+<div class="insight i-blue" style="margin-bottom:36px">
+  <div class="i-lbl">🤖 AI Executive Summary</div>
+  March was a significant scale-up month — total spend nearly doubled (+85%), driven by 7 new campaign launches and aggressive budget increases across Incorporation (+84%) and Brand (+115%). The new <strong>aimax</strong> campaign alone injected $14.6K at launch and delivered 52 conversions in its first month. Brand campaigns continue to lead on efficiency, with CPAs as low as $44–$64. One area of concern: the <strong>Accounting category</strong> spent $1,521 in March with zero conversions — a pattern likely repeating from February that warrants urgent review of keyword intent and landing page alignment.
+</div>
+
+<!-- SPEND BY CATEGORY -->
+<div class="sec">
+  <div class="sec-hdr">
+    <div><div class="sec-title">Spend by Keyword Category</div><div class="sec-sub">Feb vs Mar 2026 — combined spend, change, and keyword activity</div></div>
+  </div>
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th class="tr">Feb Spend</th>
+          <th class="tr">Mar Spend</th>
+          <th class="tr">MoM Δ</th>
+          <th style="min-width:140px">Mar Scale</th>
+          <th class="tr">Active KWs</th>
+          <th class="tr">New KWs</th>
+          <th class="tr">Paused KWs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="pill p-incorp">Incorporation</span></td>
+          <td class="tr">$51,864</td><td class="tr" style="font-weight:500">$95,504</td>
+          <td class="tr"><span class="delta d-up">↑ +84.1%</span></td>
+          <td><div style="display:flex;align-items:center;gap:8px"><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span style="font-size:11px;color:var(--muted)">64%</span></div></td>
+          <td class="tr">682</td><td class="tr" style="color:var(--green)">+220</td><td class="tr" style="color:var(--amber)">−68</td>
+        </tr>
+        <tr>
+          <td><span class="pill p-brand">Brand</span></td>
+          <td class="tr">$12,956</td><td class="tr" style="font-weight:500">$27,837</td>
+          <td class="tr"><span class="delta d-up">↑ +114.9%</span></td>
+          <td><div style="display:flex;align-items:center;gap:8px"><div class="bar-track"><div class="bar-fill" style="width:29%"></div></div><span style="font-size:11px;color:var(--muted)">19%</span></div></td>
+          <td class="tr">161</td><td class="tr" style="color:var(--green)">+30</td><td class="tr" style="color:var(--amber)">−14</td>
+        </tr>
+        <tr>
+          <td><span class="pill p-comp">Competitors</span></td>
+          <td class="tr">$6,053</td><td class="tr" style="font-weight:500">$12,474</td>
+          <td class="tr"><span class="delta d-up">↑ +106.1%</span></td>
+          <td><div style="display:flex;align-items:center;gap:8px"><div class="bar-track"><div class="bar-fill" style="width:13%"></div></div><span style="font-size:11px;color:var(--muted)">8%</span></div></td>
+          <td class="tr">158</td><td class="tr" style="color:var(--green)">+31</td><td class="tr" style="color:var(--amber)">−10</td>
+        </tr>
+        <tr>
+          <td><span class="pill p-sec">Secretary</span></td>
+          <td class="tr">$5,834</td><td class="tr" style="font-weight:500">$9,284</td>
+          <td class="tr"><span class="delta d-up">↑ +59.1%</span></td>
+          <td><div style="display:flex;align-items:center;gap:8px"><div class="bar-track"><div class="bar-fill" style="width:10%"></div></div><span style="font-size:11px;color:var(--muted)">6%</span></div></td>
+          <td class="tr">65</td><td class="tr" style="color:var(--green)">+6</td><td class="tr" style="color:var(--amber)">−5</td>
+        </tr>
+        <tr>
+          <td><span class="pill p-indo">Indonesia</span></td>
+          <td class="tr">$2,791</td><td class="tr" style="font-weight:500">$3,419</td>
+          <td class="tr"><span class="delta d-up">↑ +22.5%</span></td>
+          <td><div style="display:flex;align-items:center;gap:8px"><div class="bar-track"><div class="bar-fill" style="width:4%"></div></div><span style="font-size:11px;color:var(--muted)">2%</span></div></td>
+          <td class="tr">110</td><td class="tr" style="color:var(--green)">+10</td><td class="tr" style="color:var(--amber)">−12</td>
+        </tr>
+        <tr>
+          <td><span class="pill p-acc">Accounting</span></td>
+          <td class="tr">$1,524</td><td class="tr" style="font-weight:500">$1,521</td>
+          <td class="tr"><span class="delta d-fl">≈ flat</span></td>
+          <td><div style="display:flex;align-items:center;gap:8px"><div class="bar-track"><div class="bar-fill" style="width:2%"></div></div><span style="font-size:11px;color:var(--muted)">1%</span></div></td>
+          <td class="tr">41</td><td class="tr" style="color:var(--muted)">—</td><td class="tr" style="color:var(--muted)">—</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="insight i-amber">
+    <div class="i-lbl">🤖 AI Insight</div>
+    Incorporation absorbs 64% of total budget and is scaling aggressively — watch CPA trends as the new aimax and Aspire campaigns ramp up. Brand is the fastest-growing category in relative terms (+115%), with new Chinese-language and Indonesian campaigns now live. Indonesia grew conservatively (+22.5%) — CPA remains high, worth monitoring whether the newer keywords improve efficiency. <strong>Accounting has been flat for two months with zero conversions</strong> — this needs an urgent review of whether the keyword set matches your target audience's purchase intent.
+  </div>
+</div>
+
+<!-- CAMPAIGNS -->
+<div class="sec">
+  <div class="sec-hdr">
+    <div><div class="sec-title">Campaign Analysis</div><div class="sec-sub">Performance breakdown · March 2026</div></div>
+    <div class="tabs" id="cTabs">
+      <button class="tab active" data-c="all" onclick="cFilter('all')">All</button>
+      <button class="tab" data-c="Incorporation" onclick="cFilter('Incorporation')">Incorporation</button>
+      <button class="tab" data-c="Brand" onclick="cFilter('Brand')">Brand</button>
+      <button class="tab" data-c="Competitors" onclick="cFilter('Competitors')">Competitors</button>
+      <button class="tab" data-c="Secretary" onclick="cFilter('Secretary')">Secretary</button>
+      <button class="tab" data-c="Indonesia" onclick="cFilter('Indonesia')">Indonesia</button>
+      <button class="tab" data-c="Accounting" onclick="cFilter('Accounting')">Accounting</button>
+    </div>
+  </div>
+
+  <div class="subsec-lbl lbl-green">✦ 1. Top Performing Campaigns — March (by conversions)</div>
+  <div class="card"><div class="tbl-wrap"><table>
+    <thead><tr><th>Campaign</th><th>Category</th><th class="tr">Conversions</th><th class="tr">Spend</th><th class="tr">CPA</th><th class="tr">CTR</th></tr></thead>
+    <tbody id="cTop"></tbody>
+  </table></div></div>
+  <div class="insight i-green" id="cTopIns"><div class="i-lbl">🤖 AI Insight</div><span id="cTopTxt"></span></div>
+
+  <div class="subsec-lbl lbl-red">✦ 2. Poor Performing Campaigns — March (spend &gt;$100, 0 conversions)</div>
+  <div class="card"><div class="tbl-wrap"><table>
+    <thead><tr><th>Campaign</th><th>Category</th><th class="tr">Mar Spend</th><th class="tr">Impressions</th><th class="tr">Clicks</th><th class="tr">Conversions</th></tr></thead>
+    <tbody id="cPoor"></tbody>
+  </table></div></div>
+  <div class="insight i-red" id="cPoorIns"><div class="i-lbl">🤖 AI Insight</div><span id="cPoorTxt"></span></div>
+
+  <div class="subsec-lbl lbl-blue">✦ 3. New Campaigns Launched in March</div>
+  <div class="card"><div class="tbl-wrap"><table>
+    <thead><tr><th>Campaign</th><th>Category</th><th class="tr">Mar Spend</th><th class="tr">Conversions</th><th class="tr">Impressions</th><th class="tc">Status</th></tr></thead>
+    <tbody id="cNew"></tbody>
+  </table></div></div>
+  <div class="insight i-blue" id="cNewIns"><div class="i-lbl">🤖 AI Insight</div><span id="cNewTxt"></span></div>
+
+  <div class="subsec-lbl lbl-amber">✦ 4. Paused Campaigns in March</div>
+  <div class="card">
+    <div style="padding:28px;text-align:center;color:var(--muted);font-size:13px">
+      <div style="font-size:26px;margin-bottom:8px">✓</div>
+      No campaigns were fully paused in March — all 25 February campaigns remained active, and 7 new ones were added.
+    </div>
+  </div>
+</div>
+
+<!-- KEYWORDS -->
+<div class="sec">
+  <div class="sec-hdr">
+    <div><div class="sec-title">Keyword Analysis</div><div class="sec-sub">Active keyword performance · March 2026 · Filter by category</div></div>
+    <div class="tabs" id="kTabs">
+      <button class="tab active" data-k="all" onclick="kFilter('all')">All</button>
+      <button class="tab" data-k="Incorporation" onclick="kFilter('Incorporation')">Incorporation</button>
+      <button class="tab" data-k="Brand" onclick="kFilter('Brand')">Brand</button>
+      <button class="tab" data-k="Competitors" onclick="kFilter('Competitors')">Competitors</button>
+      <button class="tab" data-k="Secretary" onclick="kFilter('Secretary')">Secretary</button>
+      <button class="tab" data-k="Indonesia" onclick="kFilter('Indonesia')">Indonesia</button>
+    </div>
+  </div>
+
+  <div class="subsec-lbl lbl-green">✦ 4. Top Performing Keywords — March (by conversions)</div>
+  <div class="card"><div class="tbl-wrap"><table>
+    <thead><tr><th>Keyword</th><th>Category</th><th class="tr">Conv</th><th class="tr">Cost</th><th class="tr">Impr</th><th class="tr">CPC</th></tr></thead>
+    <tbody id="kTop"></tbody>
+  </table></div></div>
+  <div class="insight i-green" id="kTopIns"><div class="i-lbl">🤖 AI Insight</div><span id="kTopTxt"></span></div>
+
+  <div class="subsec-lbl lbl-red">✦ 5. Poor Performing Keywords — March (spend &gt;$50, 0 conversions)</div>
+  <div class="card"><div class="tbl-wrap"><table>
+    <thead><tr><th>Keyword</th><th>Category</th><th>Campaign</th><th class="tr">Cost</th><th class="tr">Impr</th><th class="tr">CPC</th></tr></thead>
+    <tbody id="kPoor"></tbody>
+  </table></div></div>
+  <div class="insight i-red" id="kPoorIns"><div class="i-lbl">🤖 AI Insight</div><span id="kPoorTxt"></span></div>
+
+  <div class="subsec-lbl lbl-amber">✦ 6. Paused Keywords in March (had impressions in Feb, zero in Mar)</div>
+  <div class="card"><div class="tbl-wrap"><table>
+    <thead><tr><th>Keyword</th><th>Category</th><th>Campaign</th><th>Match</th><th class="tr">Feb Impr</th><th class="tr">Feb Cost</th><th class="tr">Feb Conv</th></tr></thead>
+    <tbody id="kPaused"></tbody>
+  </table></div></div>
+  <div class="insight i-amber" id="kPausedIns"><div class="i-lbl">🤖 AI Insight</div><span id="kPausedTxt"></span></div>
+</div>
+
+</div>
+<script>
+const CC={Brand:'p-brand',Incorporation:'p-incorp',Secretary:'p-sec',Competitors:'p-comp',Accounting:'p-acc',Indonesia:'p-indo'};
+const ORD=['Incorporation','Brand','Competitors','Secretary','Indonesia','Accounting'];
+const pill=c=>`<span class="pill ${CC[c]||''}">${c}</span>`;
+const fmt=v=>v==null?'—':'$'+Number(v).toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2});
+const fmtN=v=>Number(v).toLocaleString();
+const cpaC=v=>!v?'':v<100?'cpa-g':v<300?'cpa-m':'cpa-b';
+
+const topCamps=[
+  {campaign:'brand_sg_search',cat:'Brand',conv:201.1,cost:12928,cpa:64.28,ctr:30.7},
+  {campaign:'brand_all_search',cat:'Brand',conv:98.3,cost:5021,cpa:51.06,ctr:19.0},
+  {campaign:'incorporation_company_sg_search',cat:'Incorporation',conv:69.5,cost:18282,cpa:262.94,ctr:10.3},
+  {campaign:'incorporation_target_singapore_ind_mal_search',cat:'Incorporation',conv:56.5,cost:4168,cpa:73.72,ctr:7.7},
+  {campaign:'incorporation_target_singapore_all2_search',cat:'Incorporation',conv:56.3,cost:32928,cpa:584.44,ctr:7.1},
+  {campaign:'brand_singapore_apac2_ph-vn-in_search',cat:'Brand',conv:54.1,cost:2411,cpa:44.54,ctr:22.5},
+  {campaign:'incorporation_competitors_sg_search',cat:'Competitors',conv:52.0,cost:10972,cpa:211.05,ctr:2.7},
+  {campaign:'incorporation_company_sg_search_aimax',cat:'Incorporation',conv:51.8,cost:14623,cpa:282.14,ctr:6.9,is_new:true},
+  {campaign:'nonbrand_incorporation_target_uae_all2_search',cat:'Brand',conv:32.0,cost:5485,cpa:171.46,ctr:9.9},
+  {campaign:'secretary_general_sg_search',cat:'Secretary',conv:25.6,cost:8256,cpa:323.01,ctr:4.3},
+];
+
+const poorCamps=[
+  {campaign:'accounting_general_sg_search_v2',cat:'Accounting',cost:1521,impr:8127,clicks:228},
+  {campaign:'incorporation_target_singapore_europe_germany_all2_search',cat:'Incorporation',cost:395,impr:658,clicks:58,is_new:true},
+  {campaign:'brand_singapore_europe2_es-fr-ch-de-se-nl_search',cat:'Brand',cost:138,impr:172,clicks:22},
+  {campaign:'incorporation_competitor_sleek_singapore_search',cat:'Competitors',cost:124,impr:733,clicks:49,is_new:true},
+];
+
+const newCamps=[
+  {campaign:'incorporation_company_sg_search_aimax',cat:'Incorporation',cost:14623.25,conv:51.8,impr:21213},
+  {campaign:'brand_singapore_id_search',cat:'Brand',cost:143.29,conv:3.0,impr:183},
+  {campaign:'incorporation_target_singapore_canada_all2_search',cat:'Incorporation',cost:843.35,conv:3.0,impr:553},
+  {campaign:'incorporation_competitor_sleek_singapore_search',cat:'Competitors',cost:124.20,conv:0,impr:733},
+  {campaign:'incorporation_target_singapore_europe_germany_all2_search',cat:'Incorporation',cost:395.34,conv:0,impr:658},
+  {campaign:'brand_sg_search_chinese',cat:'Brand',cost:83.13,conv:2.16,impr:90},
+  {campaign:'incorporation_company_singapore_japan_search',cat:'Incorporation',cost:83.82,conv:0,impr:112},
+];
+
+const topKws={
+  Secretary:[
+    {kw:'"corporate secretary"',camp:'secretary_general_sg_search',conv:16.6,cost:5960.75,impr:6137,cpc:21.83},
+    {kw:'"company secretary singapore"',camp:'secretary_general_sg_search',conv:4.0,cost:133.31,impr:161,cpc:7.41},
+    {kw:'[singapore secretary services]',camp:'secretary_general_singapore_all_search',conv:3.7,cost:219.01,impr:146,cpc:16.85},
+    {kw:'[company secretary singapore]',camp:'secretary_general_singapore_all_search',conv:3.4,cost:110.99,impr:85,cpc:27.75},
+    {kw:'[corporate secretary services in singapore]',camp:'secretary_general_singapore_all_search',conv:3.0,cost:211.48,impr:88,cpc:23.5},
+    {kw:'"File corporate tax"',camp:'secretary_general_sg_search',conv:2.0,cost:948.33,impr:2084,cpc:11.85},
+  ],
+  Competitors:[
+    {kw:'sleek corporate secretary',camp:'incorporation_competitors_sg_search',conv:20.1,cost:2160.87,impr:6251,cpc:18.01},
+    {kw:'sleek',camp:'incorporation_competitors_sg_search',conv:9.5,cost:3970.86,impr:5004,cpc:23.09},
+    {kw:'[sleek singapore]',camp:'incorporation_competitors_singapore_search',conv:9.0,cost:542.44,impr:1242,cpc:9.52},
+    {kw:'a1 corp',camp:'incorporation_competitors_sg_search',conv:8.4,cost:1961.34,impr:7129,cpc:8.17},
+    {kw:'guide me singapore',camp:'incorporation_competitors_sg_search',conv:6.2,cost:1094.13,impr:4139,cpc:10.13},
+    {kw:'sleek singapore',camp:'incorporation_competitors_sg_search',conv:3.7,cost:1034.48,impr:931,cpc:36.95},
+    {kw:'[counto]',camp:'incorporation_competitors_singapore_search',conv:3.2,cost:29.73,impr:81,cpc:7.43},
+  ],
+  Incorporation:[
+    {kw:'"setup a company in singapore"',camp:'incorporation_target_singapore_all2_search',conv:45.2,cost:13568.98,impr:6257,cpc:20.65},
+    {kw:'"how to register a company in singapore"',camp:'incorporation_company_sg_search_aimax',conv:16.0,cost:1324.63,impr:860,cpc:15.77},
+    {kw:'Open company in singapore',camp:'incorporation_target_singapore_ind_mal_search',conv:16.0,cost:442.58,impr:2296,cpc:3.43},
+    {kw:'"setting company in singapore"',camp:'incorporation_target_singapore_all2_search_aspire',conv:11.5,cost:3567.13,impr:2522,cpc:20.86},
+    {kw:'"incorporate business in singapore"',camp:'incorporation_target_singapore_ind_mal_search',conv:9.4,cost:459.45,impr:710,cpc:8.51},
+    {kw:'[company registration singapore]',camp:'incorporation_company_sg_search',conv:7.5,cost:1150.38,impr:637,cpc:15.34},
+    {kw:'[acra]',camp:'incorporation_company_sg_search',conv:7.0,cost:2006.81,impr:3893,cpc:3.44},
+    {kw:'"register company in singapore"',camp:'incorporation_target_singapore_th_uae_it_au_search',conv:5.48,cost:861.28,impr:958,cpc:9.52},
+  ],
+  Brand:[
+    {kw:'[osome]',camp:'brand_sg_search',conv:136.6,cost:9505.22,impr:4937,cpc:5.74},
+    {kw:'"osome"',camp:'brand_all_search',conv:54.0,cost:3602.13,impr:5990,cpc:3.46},
+    {kw:'[osome singapore]',camp:'brand_sg_search',conv:43.6,cost:1963.53,impr:659,cpc:8.88},
+    {kw:'[osome singapore]',camp:'brand_all_search',conv:43.3,cost:1338.65,impr:634,cpc:6.28},
+    {kw:'"osome"',camp:'brand_singapore_apac2_ph-vn-in_search',conv:33.7,cost:1271.56,impr:2631,cpc:2.16},
+    {kw:'"start up a company in singapore"',camp:'nonbrand_incorporation_target_uae_all2_search',conv:22.0,cost:3958.59,impr:1604,cpc:18.16},
+    {kw:'"doing business in singapore"',camp:'nonbrand_incorporation_target_uae_all2_search',conv:8.0,cost:1050.28,impr:1094,cpc:15.68},
+  ],
+  Indonesia:[
+    {kw:'[singapore incorporation]',camp:'indonesia_gtm_singapore_search',conv:3.0,cost:213.58,impr:11,cpc:42.72},
+    {kw:'"how to set up a business in singapore"',camp:'indonesia_gtm_singapore_search',conv:2.0,cost:501.43,impr:305,cpc:20.89},
+    {kw:'"company register singapore"',camp:'indonesia_gtm_singapore_search',conv:2.0,cost:44.62,impr:155,cpc:3.19},
+    {kw:'[Open company in singapore]',camp:'indonesia_gtm_singapore_search',conv:1.3,cost:257.25,impr:31,cpc:51.45},
+  ],
+};
+
+const poorKws={
+  Secretary:[
+    {kw:'"corp sec services"',camp:'secretary_general_sg_search',cost:268.29,impr:479,cpc:14.12},
+    {kw:'"corporate secretary services"',camp:'secretary_general_sg_search',cost:213.77,impr:545,cpc:17.81},
+    {kw:'"company secretary"',camp:'secretary_general_sg_search',cost:143.59,impr:466,cpc:7.56},
+    {kw:'"secretarial services singapore"',camp:'secretary_general_sg_search',cost:135.21,impr:84,cpc:15.02},
+    {kw:'[company secretary firm in singapore]',camp:'secretary_general_singapore_all_search',cost:114.33,impr:34,cpc:28.58},
+  ],
+  Competitors:[
+    {kw:'mycounto singapore',camp:'incorporation_competitors_sg_search',cost:137.27,impr:442,cpc:6.86},
+    {kw:'[jje]',camp:'incorporation_competitors_singapore_search',cost:71.69,impr:723,cpc:5.97},
+    {kw:'[sleek incorporation]',camp:'incorporation_competitors_singapore_search',cost:65.77,impr:67,cpc:9.4},
+    {kw:'[rikvin]',camp:'incorporation_competitors_singapore_search',cost:64.0,impr:135,cpc:9.14},
+    {kw:'sleek reviews',camp:'incorporation_competitors_sg_search',cost:55.48,impr:65,cpc:55.48},
+  ],
+  Incorporation:[
+    {kw:'"acra registration singapore"',camp:'incorporation_target_singapore_all2_search',cost:1792.07,impr:1151,cpc:17.74},
+    {kw:'"limited liability partnership registration"',camp:'incorporation_target_singapore_all2_search',cost:1396.18,impr:2034,cpc:17.03},
+    {kw:'"business registration singapore"',camp:'incorporation_target_singapore_all2_search_aspire',cost:924.46,impr:1213,cpc:12.33},
+    {kw:'"company registration cost singapore"',camp:'incorporation_target_singapore_all2_search',cost:876.26,impr:391,cpc:17.53},
+    {kw:'"business bank account singapore"',camp:'incorporation_target_singapore_all2_search_aspire',cost:503.94,impr:943,cpc:11.2},
+    {kw:'"company name registration"',camp:'incorporation_company_sg_search_aimax',cost:450.14,impr:414,cpc:9.0},
+    {kw:'"open a company in singapore"',camp:'incorporation_target_singapore_all2_search',cost:408.93,impr:257,cpc:17.78},
+    {kw:'"start business in singapore"',camp:'incorporation_target_singapore_aus_search',cost:375.96,impr:332,cpc:18.8},
+    {kw:'[registration company singapore]',camp:'incorporation_company_sg_search_aimax',cost:369.85,impr:154,cpc:14.22},
+  ],
+  Accounting:[
+    {kw:'"business tax filing"',camp:'accounting_general_sg_search_v2',cost:596.56,impr:2887,cpc:8.9},
+    {kw:'"tax filing services"',camp:'accounting_general_sg_search_v2',cost:486.38,impr:2405,cpc:6.66},
+    {kw:'"business tax consultant"',camp:'accounting_general_sg_search_v2',cost:155.96,impr:816,cpc:9.75},
+    {kw:'"corporate taxation"',camp:'accounting_general_sg_search_v2',cost:119.74,impr:959,cpc:5.99},
+    {kw:'"corporate tax filing"',camp:'accounting_general_sg_search_v2',cost:78.35,impr:533,cpc:7.12},
+  ],
+  Brand:[
+    {kw:'"singapore incorporated company"',camp:'nonbrand_incorporation_target_uae_all2_search',cost:113.38,impr:166,cpc:9.45},
+    {kw:'"register company in singapore"',camp:'nonbrand_incorporation_target_uae_all2_search',cost:78.19,impr:50,cpc:13.03},
+    {kw:'"osome.com"',camp:'brand_singapore_europe2_es-fr-ch-de-se-nl_search',cost:63.64,impr:52,cpc:6.36},
+    {kw:'"pte ltd singapore"',camp:'nonbrand_incorporation_target_uae_all2_search',cost:55.28,impr:76,cpc:7.9},
+  ],
+  Indonesia:[
+    {kw:'[how to open a company in singapore]',camp:'indonesia_gtm_singapore_search',cost:221.59,impr:40,cpc:24.62},
+    {kw:'[setting up a company in singapore]',camp:'indonesia_gtm_singapore_search',cost:210.21,impr:38,cpc:42.04},
+    {kw:'"starting business in singapore"',camp:'indonesia_gtm_singapore_search',cost:183.72,impr:364,cpc:15.31},
+    {kw:'"singapore incorporation"',camp:'indonesia_gtm_singapore_search',cost:164.7,impr:161,cpc:23.53},
+    {kw:'[setup company in singapore]',camp:'indonesia_gtm_singapore_search',cost:160.47,impr:24,cpc:40.12},
+    {kw:'"how to register a company in singapore"',camp:'indonesia_gtm_singapore_search',cost:128.31,impr:29,cpc:64.16},
+    {kw:'[set up a company in singapore]',camp:'indonesia_gtm_singapore_search',cost:117.97,impr:8,cpc:117.97},
+  ],
+};
+
+const pausedKws={
+  Competitors:[
+    {kw:'[sfm corporation]',camp:'incorporation_competitors_singapore_search',match:'Exact',fi:23,fc:7.96,fconv:0},
+    {kw:'xibo',camp:'incorporation_competitors_sg_search',match:'Broad',fi:4,fc:1.73,fconv:0},
+    {kw:'[sbsgroup]',camp:'incorporation_competitors_singapore_search',match:'Exact',fi:3,fc:0.98,fconv:0},
+    {kw:'[statrys sg]',camp:'incorporation_competitors_singapore_search',match:'Exact',fi:1,fc:0,fconv:0},
+    {kw:'[statrys accounting]',camp:'incorporation_competitors_singapore_search',match:'Exact',fi:1,fc:0,fconv:0},
+  ],
+  Incorporation:[
+    {kw:'"Open company in singapore"',camp:'incorporation_target_singapore_my_search',match:'Phrase',fi:28,fc:98.24,fconv:0},
+    {kw:'"setting up company in singapore by foreigner"',camp:'incorporation_target_singapore_th_uae_it_au_search',match:'Phrase',fi:28,fc:30.32,fconv:0},
+    {kw:'[foreign company registration singapore]',camp:'incorporation_target_singapore_all2_search',match:'Exact',fi:8,fc:26.98,fconv:0},
+    {kw:'[foreigner start business in singapore]',camp:'incorporation_target_singapore_all2_search',match:'Exact',fi:18,fc:18.83,fconv:0},
+  ],
+  Indonesia:[
+    {kw:'[starting a business in singapore]',camp:'indonesia_gtm_singapore_search',match:'Exact',fi:36,fc:92.92,fconv:0},
+    {kw:'"how to set up a singapore company"',camp:'indonesia_gtm_singapore_search',match:'Phrase',fi:15,fc:40.14,fconv:0},
+    {kw:'[register a company name in singapore]',camp:'indonesia_gtm_singapore_search',match:'Exact',fi:4,fc:28.15,fconv:0},
+    {kw:'"register singapore company"',camp:'indonesia_gtm_singapore_search',match:'Phrase',fi:10,fc:25.36,fconv:0},
+  ],
+  Brand:[
+    {kw:'"start up a company in singapore"',camp:'nonbrand_incorporation_target_uae_all2_search',match:'Phrase',fi:767,fc:1556.27,fconv:10,alert:true},
+    {kw:'"singapore company registration"',camp:'nonbrand_incorporation_target_uae_all2_search',match:'Phrase',fi:13,fc:15.21,fconv:0},
+    {kw:'"osome review"',camp:'brand_all_search',match:'Phrase',fi:1,fc:0,fconv:0},
+  ],
+  Secretary:[
+    {kw:'"corporate secretarial companies in singapore"',camp:'secretary_general_singapore_all_search',match:'Phrase',fi:47,fc:8.6,fconv:0},
+    {kw:'[best corporate secretarial services singapore]',camp:'secretary_general_singapore_all_search',match:'Exact',fi:2,fc:0,fconv:0},
+    {kw:'[corporate secretary fees singapore]',camp:'secretary_general_singapore_all_search',match:'Exact',fi:3,fc:0,fconv:0},
+    {kw:'"company secretary service"',camp:'secretary_general_sg_search',match:'Phrase',fi:2,fc:0,fconv:0},
+  ],
+};
+
+const cIns={
+  all:{
+    top:'Brand campaigns are leading on efficiency — <strong>brand_sg_search</strong> delivered 201 conversions at $64 CPA and <strong>brand_singapore_apac2</strong> achieved just $45 CPA, the most efficient in the account. The new <strong>aimax</strong> campaign launched strong with 52 conversions at $282 CPA — healthy for a first month, watch trajectory in April. <strong>incorporation_target_ind_mal</strong> is a hidden gem: 56 conversions at a $74 CPA, far below the Incorporation category average of ~$400+.',
+    poor:'The <strong>Accounting campaign</strong> is the most urgent issue — $1,521 spent with zero conversions. Keywords like "business tax filing" and "tax filing services" likely attract users seeking information or navigating government portals, not engaging service providers. Recommend reviewing the keyword set for purchase-intent terms and testing a dedicated landing page. The Europe/Germany and Sleek-specific campaigns are in their first month — too early to judge, revisit in April.',
+    new:'7 new campaigns launched in March — the most significant being <strong>aimax</strong> ($14.6K, 52 conversions), the single largest new investment this month. New geographic expansions into <strong>Canada, Germany, and Japan</strong> are early tests with minimal spend. The new <strong>Sleek competitor campaign</strong> is a smart strategic move — 733 impressions with 0 conversions in month 1 is typical; review ad copy and bid strategy for April.',
+  },
+  Incorporation:{
+    top:'<strong>incorporation_target_singapore_all2_search</strong> leads on conversions (56) but at a very high $584 CPA — budget doubled to $32.9K this month. The Ind/Mal campaign is significantly more efficient ($74 CPA) for similar conversion volume — strong signal to increase its budget. The new <strong>aimax</strong> campaign at $282 CPA is showing promise for a first month.',
+    poor:'No poor-performing Incorporation campaigns in terms of spend (all spending campaigns converted). However, watch the new Germany and Canada campaigns — they have early spend with zero conversions and should be reviewed by end of April.',
+    new:'New Incorporation campaigns include the high-investment <strong>aimax</strong> campaign, plus early-stage geographic expansions. The <strong>Aspire</strong> campaign saw a 646% budget increase this month — monitor CPA closely as it continues to scale.',
+  },
+  Brand:{
+    top:'Brand campaigns are the most efficient in the account. <strong>[osome]</strong> in brand_sg_search alone drove 201 campaign-level conversions. The APAC regional campaign achieves just $44–$45 CPA — excellent efficiency in international markets. Non-brand terms like "start up a company in singapore" in the UAE campaign are also performing well (22 conv).',
+    poor:'<strong>brand_singapore_europe2</strong> spent $138 with 0 conversions — this European market may have lower intent or poor ad relevance. Review ad copy localisation for the European audience.',
+    new:'New Brand campaigns targeting Chinese-language (<strong>brand_sg_search_chinese</strong>) and Indonesian (<strong>brand_singapore_id_search</strong>) audiences both generated early conversions in their first month — strong early signal.',
+  },
+  Competitors:{
+    top:'<strong>incorporation_competitors_sg_search</strong> delivered 52 conversions at $211 CPA — strong for a competitor-targeting campaign. Individual Sleek keywords like "sleek corporate secretary" (20 conv) confirm users actively evaluating Osome as an alternative. "a1 corp" at $8.17 CPC is notably efficient.',
+    poor:'<strong>incorporation_competitor_sleek_singapore_search</strong> (new campaign) spent $124 with 0 conversions in its first month — normal for a launch. The existing competitors campaign has some wasted spend on mycounto, jje, and rikvin without conversions.',
+    new:'The new <strong>Sleek-specific campaign</strong> is a focused competitor strategy. First-month 0 conversions are expected — the high impression count (733) confirms targeting is working. Focus next month on refining ad copy to highlight Osome\'s differentiators.',
+  },
+  Secretary:{
+    top:'<strong>secretary_general_sg_search</strong> is driving all Secretary conversions — "corporate secretary" at 16.6 conversions leads but at a very high $5,961 spend ($359 CPA). Lower-cost terms like "company secretary singapore" ($7.41 CPC) show more efficient pockets within the category.',
+    poor:'No Secretary campaigns qualify as poor-performing at the campaign level — all spend is concentrated in secretary_general_sg_search, which is converting. However, individual Secretary keywords have poor conversion rates (see keyword section).',
+    new:'No new Secretary campaigns launched in March — minor keyword additions only.',
+  },
+  Indonesia:{
+    top:'<strong>indonesia_gtm_singapore_search</strong> is the sole Indonesia campaign. 4 keywords drove conversions — showing the audience has intent. CPA is elevated but expected for international targeting.',
+    poor:'No Indonesia campaigns qualify as poor-performing at the campaign level. However, per-keyword analysis reveals several CPCs above $40–$117 with zero conversions — see keyword section for details.',
+    new:'No new Indonesia campaigns in March.',
+  },
+  Accounting:{
+    top:'No Accounting campaigns converted in March.',
+    poor:'<strong>accounting_general_sg_search_v2</strong> is the sole Accounting campaign — $1,521 spent, 8,127 impressions, 228 clicks, zero conversions. This is a critical issue. The keyword set ("business tax filing", "tax filing services") appears to attract informational searchers, not buyers. Urgent action recommended.',
+    new:'No new Accounting campaigns.',
+  },
+};
+
+const kIns={
+  all:{
+    top:'Brand keywords dominate conversions as expected — <strong>[osome]</strong> alone drove 137 conversions. Within non-brand, <strong>"setup a company in singapore"</strong> is the standout at 45 conversions at $20.65 CPC, confirming high commercial intent. <strong>"Open company in singapore"</strong> in the Ind/Mal campaign is exceptionally efficient at just $3.43 CPC with 16 conversions — a strong signal to expand Southeast Asian coverage. Competitor keywords like <strong>"sleek corporate secretary"</strong> (20 conv) confirm active brand-switching behaviour.',
+    poor:'ACRA-intent keywords (<strong>"acra registration singapore"</strong> — $1,792, 0 conv) suggest users navigating the government portal directly, not engaging a service provider — consider adding these as negatives or testing service-differentiation ad copy. The Accounting category keywords are all poor performers. Indonesia CPCs are critically high — <strong>"[set up a company in singapore]"</strong> at $117.97/click with 0 conversions needs an immediate bid review.',
+    paused:'118 keywords dropped to zero impressions in March. Most pauses are defensible — low-volume, non-converting terms. Critical exception: <strong>"start up a company in singapore"</strong> was paused despite generating 10 conversions and $1,556 spend in February. This appears to be an unintentional pause — review immediately as it was a proven performer.',
+  },
+  Incorporation:{
+    top:'"setup a company in singapore" at 45 conversions is the best non-brand keyword in the entire account. The Ind/Mal campaign is producing Incorporation conversions at a fraction of SG-targeted cost ($3–$8 CPC vs $15–$33), suggesting Southeast Asian audiences have strong intent with low competition — worth increasing budget allocation.',
+    poor:'ACRA and LLP registration terms are likely navigational queries — users going to ACRA\'s own portal. Consider making these negative keywords. "business bank account singapore" ($504, 0 conv) attracts users seeking bank accounts, not incorporation — needs a separate ad group with tailored messaging or should be excluded.',
+    paused:'68 Incorporation keywords paused — largely structural clean-up as new campaigns (aimax, aspire) redistributed keyword coverage. Most had no conversion history. Net keyword expansion is strongly positive with 220 new keywords activated.',
+  },
+  Brand:{
+    top:'Brand keyword efficiency is exceptional — [osome] at $5.74 CPC with 137 conversions is a core account asset. APAC brand terms convert at just $2.16 CPC. Non-brand terms like "start up a company" in the UAE campaign (22 conv) confirm Osome\'s brand recognition extends beyond pure brand searches.',
+    poor:'A small number of brand-category keywords in the UAE nonbrand campaign spent without converting — these appear to be mid-funnel informational queries. Consider separate nurture-focused landing pages for these terms.',
+    paused:'<strong>Critical alert:</strong> "start up a company in singapore" had 10 conversions and $1,556 spend in February but was paused in March. This warrants immediate investigation — it may have been accidentally excluded during campaign restructuring.',
+  },
+  Competitors:{
+    top:'Sleek-branded keywords are performing strongly — "sleek corporate secretary" alone drove 20 conversions. "a1 corp" is an underrated performer at $8.17 CPC with high impression volume (7,129). These competitor keywords represent highly qualified prospects actively evaluating alternatives to Osome\'s competitors.',
+    poor:'mycounto and jje keywords are spending without converting — these competitor brands may have limited SG presence or poor audience fit. <strong>"sleek reviews" at $55.48 CPC</strong> (essentially one click cost) is likely a bid anomaly — check immediately.',
+    paused:'Minor competitor keywords paused: sfm corporation, xibo, sbsgroup, statrys — all low-volume with no conversion history. These pauses appear intentional and appropriate.',
+  },
+  Secretary:{
+    top:'"corporate secretary" dominates at 16.6 conversions but $5,961 spend gives a $359 CPA. Lower-cost terms like "company secretary singapore" ($7.41 CPC) and "singapore secretary services" ($16.85 CPC) are more efficient. Opportunity to shift budget toward these higher-efficiency keywords.',
+    poor:'"corp sec services" and "corporate secretary services" are high-intent terms that describe exactly what Osome offers, yet converted zero times — this suggests a post-click issue (landing page or form) rather than a targeting problem. A/B test a dedicated secretary services landing page.',
+    paused:'5 Secretary keywords paused — all were low-impression, zero-conversion terms. The pauses appear appropriate and sensible.',
+  },
+  Indonesia:{
+    top:'Indonesia conversions are modest but present — [singapore incorporation] converted at only 11 impressions, suggesting very high intent from Indonesian founders seeking Singapore incorporation. CPA is high across the board, which is expected for international-targeting campaigns at this stage.',
+    poor:'Multiple Indonesia keywords have CPCs above $40–$117 with zero conversions — a significant red flag suggesting potential bid strategy misconfiguration. Recommend reducing max CPC bids by 40–50% and monitoring impression share to find the efficient range.',
+    paused:'12 Indonesia keywords paused — mostly low-intent broad terms with no conversion history. The clean-up appears appropriate and should improve campaign efficiency.',
+  },
+};
+
+function cFilter(c){
+  document.querySelectorAll('#cTabs .tab').forEach(t=>t.classList.toggle('active',t.dataset.c===c));
+  const rows=c==='all'?topCamps:topCamps.filter(r=>r.cat===c);
+  document.getElementById('cTop').innerHTML=rows.length?rows.map(r=>{
+    const nt=r.is_new?` <span class="tag tag-new">NEW</span>`:'';
+    return`<tr><td><div style="font-size:12px">${r.campaign}${nt}</div></td><td>${pill(r.cat)}</td><td class="tr" style="color:var(--green);font-weight:600">${r.conv}</td><td class="tr">${fmt(r.cost)}</td><td class="tr"><span class="${cpaC(r.cpa)}">${r.cpa?'$'+r.cpa:'—'}</span></td><td class="tr">${r.ctr}%</td></tr>`;
+  }).join(''):'<tr><td colspan="6" style="padding:20px;text-align:center;color:var(--muted)">No data for this category</td></tr>';
+
+  const pr=c==='all'?poorCamps:poorCamps.filter(r=>r.cat===c);
+  document.getElementById('cPoor').innerHTML=pr.length?pr.map(r=>{
+    const nt=r.is_new?` <span class="tag tag-new">NEW</span>`:'';
+    return`<tr><td><div style="font-size:12px">${r.campaign}${nt}</div></td><td>${pill(r.cat)}</td><td class="tr" style="color:var(--red);font-weight:600">${fmt(r.cost)}</td><td class="tr">${fmtN(r.impr)}</td><td class="tr">${fmtN(r.clicks)}</td><td class="tr" style="color:var(--muted)">0</td></tr>`;
+  }).join(''):'<tr><td colspan="6" style="padding:20px;text-align:center;color:var(--muted)">No poor-performing campaigns in this category 👍</td></tr>';
+
+  const nr=c==='all'?newCamps:newCamps.filter(r=>r.cat===c);
+  document.getElementById('cNew').innerHTML=nr.length?nr.map(r=>{
+    const cv=r.conv>0?`<span style="color:var(--green)">${r.conv}</span>`:`<span style="color:var(--muted)">0</span>`;
+    return`<tr><td><div style="font-size:12px">${r.campaign}</div></td><td>${pill(r.cat)}</td><td class="tr" style="font-weight:500">${fmt(r.cost)}</td><td class="tr">${cv}</td><td class="tr">${fmtN(r.impr)}</td><td class="tc"><span class="tag tag-new">NEW</span></td></tr>`;
+  }).join(''):'<tr><td colspan="6" style="padding:20px;text-align:center;color:var(--muted)">No new campaigns in this category</td></tr>';
+
+  const ins=cIns[c]||cIns.all;
+  document.getElementById('cTopTxt').innerHTML=ins.top;
+  document.getElementById('cPoorTxt').innerHTML=ins.poor;
+  document.getElementById('cNewTxt').innerHTML=ins.new;
+}
+
+function kFilter(k){
+  document.querySelectorAll('#kTabs .tab').forEach(t=>t.classList.toggle('active',t.dataset.k===k));
+  const cats=k==='all'?ORD:[k];
+  let h='';
+  cats.forEach(c=>(topKws[c]||[]).forEach(r=>{h+=`<tr><td><div class="kw-mono">${r.kw}</div><div class="camp-sm">${r.camp}</div></td><td>${pill(c)}</td><td class="tr" style="color:var(--green);font-weight:600">${r.conv}</td><td class="tr">${fmt(r.cost)}</td><td class="tr">${fmtN(r.impr)}</td><td class="tr">$${r.cpc}</td></tr>`;}));
+  document.getElementById('kTop').innerHTML=h||'<tr><td colspan="6" style="padding:20px;text-align:center;color:var(--muted)">No data</td></tr>';
+
+  let p='';
+  cats.forEach(c=>(poorKws[c]||[]).forEach(r=>{p+=`<tr><td><div class="kw-mono">${r.kw}</div></td><td>${pill(c)}</td><td><div class="camp-sm">${r.camp}</div></td><td class="tr" style="color:var(--red);font-weight:600">${fmt(r.cost)}</td><td class="tr">${fmtN(r.impr)}</td><td class="tr">$${r.cpc}</td></tr>`;}));
+  document.getElementById('kPoor').innerHTML=p||'<tr><td colspan="6" style="padding:20px;text-align:center;color:var(--muted)">No data</td></tr>';
+
+  let pa='';
+  cats.forEach(c=>(pausedKws[c]||[]).forEach(r=>{
+    const cv=r.fconv>0?`<span style="color:var(--red);font-weight:600">⚠ ${r.fconv}</span>`:`<span style="color:var(--muted)">0</span>`;
+    const al=r.alert?'background:rgba(248,113,113,.04);':'';
+    pa+=`<tr style="${al}"><td><div class="kw-mono">${r.kw}</div>${r.alert?'<div style="font-size:11px;color:var(--red);margin-top:2px">⚠ Was converting in Feb — review urgently</div>':''}</td><td>${pill(c)}</td><td><div class="camp-sm">${r.camp}</div></td><td style="font-size:11px;color:var(--muted)">${r.match}</td><td class="tr">${fmtN(r.fi)}</td><td class="tr">${fmt(r.fc)}</td><td class="tr">${cv}</td></tr>`;
+  }));
+  document.getElementById('kPaused').innerHTML=pa||'<tr><td colspan="7" style="padding:20px;text-align:center;color:var(--muted)">No data</td></tr>';
+
+  const ins=kIns[k]||kIns.all;
+  document.getElementById('kTopTxt').innerHTML=ins.top;
+  document.getElementById('kPoorTxt').innerHTML=ins.poor;
+  document.getElementById('kPausedTxt').innerHTML=ins.paused;
+}
+
+cFilter('all');
+kFilter('all');
+</script>
+
+
+<!-- ═══════════════════════════════════════════════════════════
+     SECTION: SQL · REVENUE · ROAS  (from CPL CSV files)
+     Data: Feb 2025 (baseline) vs Mar 2026 (current)
+     ═══════════════════════════════════════════════════════════ -->
+
+<style>
+.divider-sec{height:1px;background:var(--border);margin:0 0 48px 0}
+.note-box{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:8px;padding:12px 16px;font-size:12px;color:var(--muted);margin-bottom:20px}
+.note-box strong{color:var(--text)}
+.roasbar{display:flex;align-items:center;gap:8px}
+.roasbar-track{flex:1;background:rgba(255,255,255,.05);border-radius:4px;height:7px;max-width:120px;overflow:hidden}
+.roasbar-fill{height:100%;border-radius:4px}
+.rb-good{background:var(--green)}
+.rb-med{background:var(--amber)}
+.rb-bad{background:rgba(248,113,113,.6)}
+.roi-g{color:var(--green)}.roi-m{color:var(--amber)}.roi-b{color:var(--red)}.roi-n{color:var(--muted)}
+</style>
+
+<div class="shell" style="padding-top:0">
+
+<div class="divider-sec"></div>
+
+<div class="hdr" style="margin-bottom:28px">
+  <div>
+    <h1 style="font-size:28px">SQL, Revenue &amp; ROAS Analysis</h1>
+    <p>Pipeline quality &amp; revenue attribution by campaign · Feb 2025 baseline vs Mar 2026</p>
+  </div>
+  <div class="hdr-right">
+    <span class="period p-feb">Feb 2025 baseline</span>
+    <span style="color:var(--faint);font-size:16px">→</span>
+    <span class="period p-mar">Mar 2026 current</span>
+  </div>
+</div>
+
+<div class="note-box">
+  <strong>Data source:</strong> CPL per Campaign CSV files. Feb 2025 is used as the YoY baseline for revenue/SQL context — the Feb→Mar MoM comparison remains the primary lens. ROAS = Revenue / Ad Spend. ROAS &gt;1.0 = revenue covers spend. Note that revenue attribution lags (deals close weeks after first click), so early-month campaigns may show lower ROAS than their eventual return.
+</div>
+
+<!-- SQL + REVENUE KPIs -->
+<div class="kpi-grid" style="margin-bottom:28px">
+  <div class="kpi" style="--kpi-c:#34d399">
+    <div class="kpi-lbl">SQL from Paid</div>
+    <div class="kpi-row"><div class="kpi-main">218</div><div class="kpi-badge up">↑ +52%</div></div>
+    <div class="kpi-sub">
+      <span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb 2025: 143 SQL</span>
+      <span><span class="dot" style="background:var(--green)"></span>Mar 2026: 218 SQL</span>
+      <span>Cost/SQL: $920 ↓ from $1,020</span>
+    </div>
+  </div>
+  <div class="kpi" style="--kpi-c:#fbbf24">
+    <div class="kpi-lbl">Total Revenue from Paid</div>
+    <div class="kpi-row"><div class="kpi-main">$169K</div><div class="kpi-badge up">↑ +63%</div></div>
+    <div class="kpi-sub">
+      <span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb 2025: $103,599</span>
+      <span><span class="dot" style="background:var(--amber)"></span>Mar 2026: $169,238</span>
+    </div>
+  </div>
+  <div class="kpi" style="--kpi-c:#a78bfa">
+    <div class="kpi-lbl">Blended ROAS</div>
+    <div class="kpi-row"><div class="kpi-main">0.84x</div><div class="kpi-badge up">↑ from 0.71x</div></div>
+    <div class="kpi-sub">
+      <span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb 2025: 0.71x</span>
+      <span><span class="dot" style="background:var(--purple)"></span>Mar 2026: 0.84x</span>
+      <span style="color:var(--amber)">Trending towards breakeven (1.0x)</span>
+    </div>
+  </div>
+</div>
+
+<div class="insight i-blue" style="margin-bottom:28px">
+  <div class="i-lbl">🤖 AI Executive Summary — Revenue</div>
+  SQL volume grew +52% YoY (143 → 218) while cost per SQL improved by 10% ($1,020 → $920), meaning we're getting better pipeline at lower cost per qualified lead. Revenue grew +63% ($103K → $169K), slightly outpacing spend growth (+37% YoY on this cohort). Blended ROAS improved to 0.84x, trending toward the breakeven 1.0x target. The biggest revenue driver is <strong>Brand — delivering 2.45x ROAS</strong>, effectively subsidising the lower-ROAS acquisition campaigns. The biggest concern is the <strong>Competitors category, which dropped from 0.96x to 0.11x ROAS</strong> despite a budget doubling — conversion volume grew but revenue didn't follow.
+</div>
+
+<!-- CATEGORY SQL + ROAS TABLE -->
+<div class="sec">
+  <div class="sec-hdr">
+    <div><div class="sec-title">SQL &amp; Revenue by Category</div><div class="sec-sub">Feb 2025 baseline vs Mar 2026 · Pipeline quality metrics</div></div>
+  </div>
+  <div class="card">
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th class="tr">Feb SQL</th><th class="tr">Mar SQL</th><th class="tr">SQL Δ</th>
+          <th class="tr">Feb Revenue</th><th class="tr">Mar Revenue</th>
+          <th class="tr">Mar ROAS</th><th>ROAS Bar</th>
+          <th class="tr">Cost/SQL Mar</th>
+        </tr>
+      </thead>
+      <tbody id="catRevBody"></tbody>
+    </table>
+  </div>
+  <div class="insight i-amber">
+    <div class="i-lbl">🤖 AI Insight</div>
+    <strong>Brand (2.45x ROAS)</strong> is the only category generating more revenue than it spends, making it the profit engine of the account. <strong>Incorporation (0.64x)</strong> is the biggest investment and showing YoY improvement (from 0.47x) — this is a long sales cycle business so the lag between spend and closed revenue is expected. Most concerning: <strong>Competitors dropped from 0.96x to 0.11x</strong> ROAS despite budget doubling — the 3x more leads and 1.5x more SQL did not translate to revenue. This may reflect lower-quality leads from competitor intent, or longer sales cycles for competitor-acquired leads. <strong>Indonesia showed 0 revenue in Mar 2026</strong> despite $5.3K spend — monitor urgently as this was generating revenue in the Feb 2025 baseline period.
+  </div>
+</div>
+
+<!-- TOP SQL CAMPAIGNS + ROAS -->
+<div class="sec">
+  <div class="sec-hdr">
+    <div><div class="sec-title">Campaign Revenue &amp; ROAS Deep Dive</div><div class="sec-sub">Mar 2026 · Filter by category</div></div>
+    <div class="tabs" id="revCatTabs">
+      <button class="tab active" data-r="all" onclick="revFilter('all')">All</button>
+      <button class="tab" data-r="Incorporation" onclick="revFilter('Incorporation')">Incorporation</button>
+      <button class="tab" data-r="Brand" onclick="revFilter('Brand')">Brand</button>
+      <button class="tab" data-r="Competitors" onclick="revFilter('Competitors')">Competitors</button>
+      <button class="tab" data-r="Secretary" onclick="revFilter('Secretary')">Secretary</button>
+      <button class="tab" data-r="Indonesia" onclick="revFilter('Indonesia')">Indonesia</button>
+    </div>
+  </div>
+
+  <div class="subsec-lbl lbl-green">✦ Top Campaigns by SQL — March 2026</div>
+  <div class="card" style="margin-bottom:18px"><div class="tbl-wrap"><table>
+    <thead><tr><th>Campaign</th><th>Category</th><th class="tr">SQL</th><th class="tr">Revenue</th><th class="tr">ROAS</th><th class="tr">ROI</th><th class="tr">Cost/SQL</th><th class="tr">Leads</th><th class="tr">Clients</th></tr></thead>
+    <tbody id="topSqlBody"></tbody>
+  </table></div></div>
+  <div class="insight i-green" id="topSqlIns"><div class="i-lbl">🤖 AI Insight</div><span id="topSqlTxt"></span></div>
+
+  <div class="subsec-lbl lbl-purple" style="color:var(--purple);margin-top:28px">✦ Top Campaigns by ROAS — March 2026</div>
+  <div class="card" style="margin-bottom:18px"><div class="tbl-wrap"><table>
+    <thead><tr><th>Campaign</th><th>Category</th><th class="tr">ROAS</th><th class="tr">Revenue</th><th class="tr">Spend</th><th class="tr">ROI</th><th class="tr">SQL</th><th class="tr">Clients</th></tr></thead>
+    <tbody id="topRoasBody"></tbody>
+  </table></div></div>
+  <div class="insight i-blue" id="topRoasIns"><div class="i-lbl">🤖 AI Insight</div><span id="topRoasTxt"></span></div>
+
+  <div class="subsec-lbl lbl-red" style="margin-top:28px">✦ Poor ROAS Campaigns — March 2026 (spend &gt;$300, ROAS &lt;0.2)</div>
+  <div class="card" style="margin-bottom:18px"><div class="tbl-wrap"><table>
+    <thead><tr><th>Campaign</th><th>Category</th><th class="tr">Spend</th><th class="tr">Revenue</th><th class="tr">ROAS</th><th class="tr">ROI</th><th class="tr">SQL</th><th class="tr">Feb ROAS</th></tr></thead>
+    <tbody id="poorRoasBody"></tbody>
+  </table></div></div>
+  <div class="insight i-red" id="poorRoasIns"><div class="i-lbl">🤖 AI Insight</div><span id="poorRoasTxt"></span></div>
+</div>
+
+</div><!-- /shell revenue section -->
+
+<!-- ═══════════════════════════════════════════════════════════
+     V0 MIGRATION PROMPT
+     ═══════════════════════════════════════════════════════════ -->
+<style>
+.v0-section{background:linear-gradient(135deg,rgba(79,125,243,.08) 0%,rgba(167,139,250,.05) 100%);border-top:1px solid rgba(79,125,243,.15);padding:60px 28px;margin-top:0}
+.v0-inner{max-width:900px;margin:0 auto}
+.v0-badge{display:inline-block;background:rgba(79,125,243,.15);color:var(--accent);border:1px solid rgba(79,125,243,.25);padding:4px 12px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;margin-bottom:16px}
+.v0-title{font-family:'DM Serif Display',serif;font-size:28px;font-weight:400;color:#fff;margin-bottom:12px}
+.v0-sub{color:var(--muted);font-size:14px;margin-bottom:32px;line-height:1.7}
+.v0-prompt-wrap{background:var(--s1);border:1px solid rgba(79,125,243,.2);border-radius:12px;overflow:hidden}
+.v0-prompt-hdr{padding:12px 20px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+.v0-prompt-hdr span{font-size:11px;text-transform:uppercase;letter-spacing:.9px;color:var(--muted);font-weight:600}
+.v0-copy-btn{background:var(--accent);color:#fff;border:none;border-radius:6px;padding:5px 14px;font-size:12px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;transition:opacity .15s}
+.v0-copy-btn:hover{opacity:.85}
+.v0-prompt-body{padding:20px;font-size:12.5px;line-height:1.8;color:var(--text);font-family:'Courier New',monospace;white-space:pre-wrap;max-height:480px;overflow-y:auto}
+.v0-prompt-body::-webkit-scrollbar{width:4px}
+.v0-prompt-body::-webkit-scrollbar-thumb{background:var(--faint);border-radius:2px}
+.v0-workflow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:32px}
+.v0-step{background:var(--s1);border:1px solid var(--border);border-radius:10px;padding:18px 20px}
+.v0-step-num{font-family:'DM Serif Display',serif;font-size:28px;color:var(--accent);margin-bottom:8px}
+.v0-step-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:4px}
+.v0-step-desc{font-size:12px;color:var(--muted);line-height:1.6}
+@media(max-width:700px){.v0-workflow{grid-template-columns:1fr}}
+</style>
+
+<div class="v0-section">
+  <div class="v0-inner">
+    <div class="v0-badge">→ Migrate to v0</div>
+    <div class="v0-title">Turn this into a self-serve app on v0</div>
+    <div class="v0-sub">This report was generated from 3 files: the SG Keyword Report (Feb &amp; Mar tabs) and 2 CPL CSVs. The prompt below rebuilds the entire dashboard as a v0/Next.js app where you upload the same 3 files each month and get the same report automatically — no Claude session required.</div>
+
+    <div class="v0-workflow">
+      <div class="v0-step">
+        <div class="v0-step-num">01</div>
+        <div class="v0-step-title">Upload 3 Files</div>
+        <div class="v0-step-desc">SG_Keyword_Report.xlsx (with Feb &amp; Mar sheets) + CPL_per_Campaign_prev.csv + CPL_per_Campaign_current.csv</div>
+      </div>
+      <div class="v0-step">
+        <div class="v0-step-num">02</div>
+        <div class="v0-step-title">Auto-Process</div>
+        <div class="v0-step-desc">App parses all 3 files client-side, categorises campaigns, computes all MoM deltas, SQL, ROAS, and keyword activity</div>
+      </div>
+      <div class="v0-step">
+        <div class="v0-step-num">03</div>
+        <div class="v0-step-title">Full Report</div>
+        <div class="v0-step-desc">Same dashboard renders instantly with all 6 sections, category filters, AI insights, and v0 styling</div>
+      </div>
+    </div>
+
+    <div class="v0-prompt-wrap">
+      <div class="v0-prompt-hdr">
+        <span>v0 Starter Prompt — Copy &amp; Paste into v0.dev</span>
+        <button class="v0-copy-btn" onclick="copyPrompt()">Copy Prompt</button>
+      </div>
+      <div class="v0-prompt-body" id="v0PromptText">Build a Google Ads MoM Performance Dashboard as a Next.js app using shadcn/ui, Tailwind CSS, and Recharts. The app should be a single-page tool that accepts 3 file uploads and renders a full CEO-facing analytics report.
+
+## FILES TO ACCEPT
+1. SG_Keyword_Report.xlsx — an Excel file with two sheets named "SG Keyword Report - February" and "SG Keyword Report - March". Each sheet has a header row with: Keyword status, Keyword, Match type, Campaign, Ad group, Status, Cost, Impr., Clicks, CTR, Avg. CPC, Conversions, Quality Score, etc.
+2. CPL_prev.csv — Previous period CPL data. Columns include: Campaign, Cost, Leads from Paid, SQL from Paid, Clients from Paid, Total Revenue from Paid, ROI, Cost per Lead, Cost per SQL, Is Test Campaign (Yes / No), AVG Score
+3. CPL_current.csv — Current period CPL data. Same structure as CPL_prev.csv.
+
+## CAMPAIGN CATEGORISATION
+Categorise each campaign name using these rules (check in order):
+- Contains "brand" → Brand
+- Contains "accounting" → Accounting
+- Contains "secretary" → Secretary
+- Contains "competitor" or "sleek" → Competitors
+- Contains "incorporation" or "performance_max_incorp" → Incorporation
+- Contains "indonesia" → Indonesia
+- Otherwise → Other (exclude from most analyses)
+
+## PROCESSING LOGIC
+
+### From the Excel keyword file:
+- Parse both sheets; skip header rows above the row containing "Keyword status"
+- Skip rows where Campaign is "--" or null (these are aggregate rows)
+- Compute per-category spend, impression, click, conversion totals for Feb and Mar
+- Active keywords = keywords with Impr. > 0
+- New keywords in Mar = keywords with Mar impr > 0 AND Feb impr = 0 (matched on Keyword + Campaign + Match type)
+- Paused keywords in Mar = keywords with Feb impr > 0 AND Mar impr = 0
+- Top performing keywords = Mar active keywords sorted by Conversions desc, show top 10 per category
+- Poor performing keywords = Mar keywords with Cost > 50 and Conversions = 0, sorted by Cost desc
+- Campaign-level: aggregate cost, impressions, clicks, conversions per campaign for each month
+
+### From the CPL CSV files:
+- Filter out rows where "Is Test Campaign (Yes / No)" = "Yes"
+- Filter out rows where Campaign categorisation = "Other" or Campaign is null/NaN
+- Clean monetary values: strip $, commas, convert to float
+- Clean percentage values: strip %, convert to float
+- Compute ROAS = Total Revenue from Paid / Cost (0 if either is 0)
+- Top SQL campaigns = sorted by SQL from Paid desc (current period)
+- Top ROAS campaigns = sorted by ROAS desc, filtered to Cost > 200
+- Poor ROAS campaigns = Cost > 300 and ROAS < 0.2, sorted by Cost desc
+
+## DASHBOARD SECTIONS (render all of these)
+
+### Overview KPIs (3 cards)
+- Total Spend: Feb vs Mar, MoM %
+- Total Campaigns: Feb vs Mar (campaigns with any impressions), MoM %
+- Active Keywords: Feb vs Mar (keywords with impr > 0), MoM %
+
+### Spend by Category Table
+One row per category with: Feb Spend, Mar Spend, MoM %, bar chart, Active KWs, New KWs, Paused KWs
+
+### Campaign Analysis (with category filter tabs)
+Sub-sections:
+1. Top Performing (by conversions, Mar)
+2. Poor Performing (cost > $100, 0 conversions, Mar)
+3. New Campaigns (no Feb impressions, have Mar impressions)
+4. Paused Campaigns (had Feb impressions, 0 Mar impressions)
+
+### Keyword Analysis (with category filter tabs)
+Sub-sections:
+1. Top Performing Keywords (by conversions, Mar)
+2. Poor Performing Keywords (cost > $50, 0 conversions, Mar)
+3. Paused Keywords (with ⚠ flag if they had conversions in Feb)
+
+### SQL, Revenue & ROAS (from CPL files)
+Summary KPIs: Total SQL, Total Revenue, Blended ROAS (current vs prev)
+Category table: SQL prev/current, Revenue prev/current, ROAS, Cost/SQL
+Sub-sections with category filter:
+1. Top SQL campaigns (current period)
+2. Top ROAS campaigns (current period, cost > $200)
+3. Poor ROAS campaigns (cost > $300, ROAS < 0.2)
+
+## UI REQUIREMENTS
+- Dark theme: background #0b0d12, card background #111419, borders rgba(255,255,255,0.07)
+- Accent blue #4f7df3, green #34d399, red #f87171, amber #fbbf24, purple #a78bfa
+- Font: DM Sans (body) + DM Serif Display (headings) from Google Fonts
+- Category color pills: Brand=purple, Incorporation=blue, Secretary=green, Competitors=amber, Accounting=pink, Indonesia=teal
+- Category filter tabs update all sub-sections within a section simultaneously
+- All tables scrollable, max-height 400px
+- ROAS color coding: > 1.0 = green, 0.5–1.0 = amber, < 0.5 = red
+- CPA color coding: < $100 = green, $100–$300 = amber, > $300 = red
+- Delta badges: green for positive MoM, red for negative, grey for flat (< ±5%)
+- AI insight boxes below each sub-section (static pre-written insights per category/section, or use an /api/analyze route with streaming if you want dynamic AI)
+
+## FILE UPLOAD UX
+- Show a clean upload area accepting all 3 files before the report renders
+- Validate file types (.xlsx for keyword report, .csv for CPL files)
+- Show a loading state while parsing
+- Once all 3 are uploaded and parsed, render the full dashboard
+- Include a "Reset / Upload New Files" button at the top of the rendered dashboard
+
+## PARSING LIBRARIES
+- Use SheetJS (xlsx npm package) for the Excel file
+- Use PapaParse for the CSV files
+- All parsing should be client-side (no server uploads needed)
+
+## EXTRA DETAILS
+- The Excel report has a few rows at the top before the actual header (report title, date range) — find the header row by looking for the row where the first cell = "Keyword status"
+- Some Cost and conversion values may be "--" strings — treat these as 0
+- Some campaign names appear multiple times in the CSV (duplicates from different ad groups or match types) — aggregate them by summing numeric fields
+- The "Total Revenue from Paid" column may contain negative values like "-$0" — treat as 0
+- ROI column contains values like "17%", "-88%", "167%" — parse as numbers after stripping %
+
+Build this as a clean, production-ready component. Use TypeScript. Export as a default page component at app/page.tsx.
+</div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+// ── REVENUE DATA ──
+const revSummary = {"feb":{"cost":145836.4,"leads":686,"sql":143,"revenue":103599.0,"clients":68,"roas":0.71,"cpl":212.59,"csql":1019.83},"mar":{"cost":200657.9,"leads":830,"sql":218,"revenue":169238.0,"clients":104,"roas":0.84,"cpl":241.76,"csql":920.45}};
+const revCatSummary = {"Incorporation":{"feb":{"cost":105088.6,"leads":486,"sql":68,"revenue":49088.0,"clients":29,"roas":0.47,"cpl":216.23,"csql":1545.42},"mar":{"cost":134275.8,"leads":517,"sql":114,"revenue":86478.0,"clients":57,"roas":0.64,"cpl":259.72,"csql":1177.86}},"Brand":{"feb":{"cost":18235.4,"leads":135,"sql":51,"revenue":44524.0,"clients":29,"roas":2.44,"cpl":135.08,"csql":357.56},"mar":{"cost":31465.8,"leads":210,"sql":79,"revenue":77232.0,"clients":39,"roas":2.45,"cpl":149.84,"csql":398.3}},"Competitors":{"feb":{"cost":5899.9,"leads":18,"sql":6,"revenue":5660.0,"clients":5,"roas":0.96,"cpl":327.77,"csql":983.32},"mar":{"cost":12160.9,"leads":36,"sql":9,"revenue":1309.0,"clients":2,"roas":0.11,"cpl":337.8,"csql":1351.21}},"Secretary":{"feb":{"cost":7949.7,"leads":31,"sql":14,"revenue":3315.0,"clients":4,"roas":0.42,"cpl":256.44,"csql":567.84},"mar":{"cost":12625.2,"leads":36,"sql":13,"revenue":4219.0,"clients":6,"roas":0.33,"cpl":350.7,"csql":971.17}},"Indonesia":{"feb":{"cost":5980.4,"leads":10,"sql":4,"revenue":1012.0,"clients":1,"roas":0.17,"cpl":598.04,"csql":1495.1},"mar":{"cost":6940.4,"leads":22,"sql":3,"revenue":0.0,"clients":0,"roas":0,"cpl":315.47,"csql":2313.47}},"Accounting":{"feb":{"cost":2682.4,"leads":6,"sql":0,"revenue":0.0,"clients":0,"roas":0,"cpl":447.07,"csql":0},"mar":{"cost":3189.8,"leads":9,"sql":0,"revenue":0.0,"clients":0,"roas":0,"cpl":354.42,"csql":0}}};
+
+const topSqlData=[{"campaign":"brand_all_search","cat":"Brand","feb_sql":0,"mar_sql":12,"mar_revenue":24781,"feb_revenue":0,"mar_roas":4.94,"feb_roas":0,"mar_cost":5021.4,"mar_leads":44,"mar_clients":8,"mar_csql":418,"mar_roi":394},{"campaign":"incorporation_company_sg_search_aimax","cat":"Incorporation","feb_sql":0,"mar_sql":11,"mar_revenue":8244,"feb_revenue":0,"mar_roas":0.51,"feb_roas":0,"mar_cost":16210.4,"mar_leads":29,"mar_clients":9,"mar_csql":1474,"mar_roi":-49},{"campaign":"incorporation_target_singapore_ind_mal_search","cat":"Incorporation","feb_sql":11,"mar_sql":10,"mar_revenue":7121,"feb_revenue":11400,"mar_roas":1.71,"feb_roas":3.58,"mar_cost":4172,"mar_leads":38,"mar_clients":3,"mar_csql":417,"mar_roi":71},{"campaign":"nonbrand_incorporation_target_uae_all2_search","cat":"Brand","feb_sql":4,"mar_sql":10,"mar_revenue":5670,"feb_revenue":3572,"mar_roas":1.03,"feb_roas":1.18,"mar_cost":5485,"mar_leads":34,"mar_clients":1,"mar_csql":548,"mar_roi":3},{"campaign":"incorporation_competitors_sg_search","cat":"Competitors","feb_sql":6,"mar_sql":9,"mar_revenue":1309,"feb_revenue":5660,"mar_roas":0.12,"feb_roas":1.17,"mar_cost":10972.5,"mar_leads":33,"mar_clients":2,"mar_csql":1219,"mar_roi":-88},{"campaign":"secretary_general_sg_search","cat":"Secretary","feb_sql":10,"mar_sql":9,"mar_revenue":3879,"feb_revenue":572,"mar_roas":0.47,"feb_roas":0.12,"mar_cost":8256.2,"mar_leads":24,"mar_clients":5,"mar_csql":917,"mar_roi":-53},{"campaign":"brand_singapore_apac2_ph-vn-in_search","cat":"Brand","feb_sql":3,"mar_sql":7,"mar_revenue":10978,"feb_revenue":0,"mar_roas":4.55,"feb_roas":0,"mar_cost":2410.9,"mar_leads":24,"mar_clients":3,"mar_csql":344,"mar_roi":355},{"campaign":"incorporation_target_sg_search_chinese","cat":"Incorporation","feb_sql":0,"mar_sql":5,"mar_revenue":391,"feb_revenue":0,"mar_roas":0.16,"feb_roas":0,"mar_cost":2469.6,"mar_leads":11,"mar_clients":1,"mar_csql":494,"mar_roi":-84},{"campaign":"incorporation_target_singapore_th_uae_it_au_search","cat":"Incorporation","feb_sql":3,"mar_sql":5,"mar_revenue":8888,"feb_revenue":1513,"mar_roas":3.15,"feb_roas":0.28,"mar_cost":2818.4,"mar_leads":10,"mar_clients":3,"mar_csql":564,"mar_roi":215},{"campaign":"performance_max_incorp_sg_2003","cat":"Incorporation","feb_sql":2,"mar_sql":5,"mar_revenue":3418,"feb_revenue":0,"mar_roas":0.78,"feb_roas":0,"mar_cost":4381.6,"mar_leads":11,"mar_clients":3,"mar_csql":876,"mar_roi":-22}];
+
+const topRoasData=[{"campaign":"performance_max_incorp_singapore_th","cat":"Incorporation","mar_roas":6.35,"mar_revenue":5691,"mar_cost":896.1,"mar_roi":535,"mar_sql":3,"mar_clients":2,"feb_roas":0},{"campaign":"brand_all_search","cat":"Brand","mar_roas":4.94,"mar_revenue":24781,"mar_cost":5021.4,"mar_roi":394,"mar_sql":12,"mar_clients":8,"feb_roas":0},{"campaign":"brand_singapore_apac2_ph-vn-in_search","cat":"Brand","mar_roas":4.55,"mar_revenue":10978,"mar_cost":2410.9,"mar_roi":355,"mar_sql":7,"mar_clients":3,"feb_roas":0},{"campaign":"incorporation_target_singapore_th_uae_it_au_search","cat":"Incorporation","mar_roas":3.15,"mar_revenue":8888,"mar_cost":2818.4,"mar_roi":215,"mar_sql":5,"mar_clients":3,"feb_roas":0.28},{"campaign":"brand_singapore_apac_au-kr-th-my_search","cat":"Brand","mar_roas":2.94,"mar_revenue":2924,"mar_cost":993.8,"mar_roi":194,"mar_sql":1,"mar_clients":1,"feb_roas":7.72},{"campaign":"incorporation_target_singapore_all2_search","cat":"Incorporation","mar_roas":1.75,"mar_revenue":3339,"mar_cost":1913,"mar_roi":75,"mar_sql":1,"mar_clients":1,"feb_roas":0},{"campaign":"incorporation_target_singapore_ind_mal_search","cat":"Incorporation","mar_roas":1.71,"mar_revenue":7121,"mar_cost":4172,"mar_roi":71,"mar_sql":10,"mar_clients":3,"feb_roas":3.58},{"campaign":"nonbrand_incorporation_target_uae_all2_search","cat":"Brand","mar_roas":1.03,"mar_revenue":5670,"mar_cost":5485,"mar_roi":3,"mar_sql":10,"mar_clients":1,"feb_roas":1.18}];
+
+const poorRoasData=[{"campaign":"incorporation_competitors_sg_search","cat":"Competitors","mar_cost":10972.5,"mar_revenue":1309,"mar_roas":0.12,"mar_roi":-88,"mar_sql":9,"feb_roas":1.17},{"campaign":"indonesia_gtm_singapore_search","cat":"Indonesia","mar_cost":5310.8,"mar_revenue":0,"mar_roas":0,"mar_roi":-100,"mar_sql":3,"feb_roas":0.23},{"campaign":"incorporation_target_sg_search_chinese","cat":"Incorporation","mar_cost":2469.6,"mar_revenue":391,"mar_roas":0.16,"mar_roi":-84,"mar_sql":5,"feb_roas":0},{"campaign":"accounting_general_sg_search_v2","cat":"Accounting","mar_cost":1521.1,"mar_revenue":0,"mar_roas":0,"mar_roi":-100,"mar_sql":0,"feb_roas":0},{"campaign":"performance_max_incorp_singapore_uk","cat":"Incorporation","mar_cost":1231.3,"mar_revenue":0,"mar_roas":0,"mar_roi":-100,"mar_sql":0,"feb_roas":0},{"campaign":"performance_max_incorp_singapore_uae","cat":"Incorporation","mar_cost":1216.8,"mar_revenue":0,"mar_roas":0,"mar_roi":-100,"mar_sql":0,"feb_roas":0.1},{"campaign":"performance_max_incorp_singapore_usa","cat":"Incorporation","mar_cost":1192.9,"mar_revenue":0,"mar_roas":0,"mar_roi":-100,"mar_sql":0,"feb_roas":0},{"campaign":"secretary_general_singapore_my_search","cat":"Secretary","mar_cost":1153.7,"mar_revenue":0,"mar_roas":0,"mar_roi":-100,"mar_sql":0,"feb_roas":0}];
+
+const revIns={
+  all:{
+    sql:'<strong>brand_all_search</strong> leads with 12 SQL and the best ROAS (4.94x) — this is the account\'s most efficient pipeline generator at $418 Cost/SQL. The new <strong>aimax campaign</strong> delivered 11 SQL in its first month, though at a high $1,474 Cost/SQL — expected for a new campaign, watch for improvement. <strong>incorporation_target_th_uae_it_au</strong> is a standout comeback: SQL grew from 3 to 5, ROAS jumped from 0.28x to 3.15x, and ROI flipped from -72% to +215%. Suggests the targeting refinement is working.',
+    roas:'<strong>performance_max_incorp_singapore_th</strong> leads all campaigns at 6.35x ROAS with 535% ROI — $896 spent generating $5,691 revenue. This campaign should be a strong candidate for increased budget. Brand campaigns dominate the top ROAS list, confirming brand search as the highest-quality traffic source. Note: <strong>brand_singapore_apac_au-kr-th-my_search</strong> ROAS dropped from 7.72x to 2.94x MoM — still positive but worth investigating the cause.',
+    poor:'<strong>incorporation_competitors_sg_search</strong> is the most alarming: $10,972 spent with only $1,309 revenue (0.12x ROAS), down from 1.17x in the prior period. This campaign doubled its budget but revenue declined significantly — the leads are coming in (33) and SQL is growing (9) but not converting to revenue. Could indicate a sales process gap for competitor-acquired leads. <strong>Indonesia ($5.3K, 0 revenue)</strong> is concerning — it generated $1K revenue in the Feb 2025 baseline but shows $0 in Mar 2026.',
+  },
+  Incorporation:{
+    sql:'incorporation_target_ind_mal_search is the most efficient Incorporation SQL generator at $417/SQL and 1.71x ROAS. Despite a slight ROAS decline from 3.58x (Feb 2025), it remains the best value Incorporation campaign. The new aimax campaign at 11 SQL is promising but at $1,474/SQL, it needs to improve efficiency over coming months.',
+    roas:'performance_max_incorp_singapore_th at 6.35x ROAS is exceptional — 3 SQL, 2 clients, 535% ROI from a $896 spend. This is significantly underallocated given its performance. incorporation_target_singapore_th_uae_it_au jumped from 0.28x to 3.15x ROAS, showing strong improvement. The Australia and Chinese campaigns remain under 1.0x ROAS.',
+    poor:'The PMAX campaigns for UK, UAE, and USA are all at 0 ROAS with $1,100–$1,200 each in March spend. These geo-targeting experiments appear to be generating leads but no attributed revenue yet — review attribution window before pausing.',
+  },
+  Brand:{
+    sql:'brand_all_search delivered 12 SQL at 4.94x ROAS — the most efficient paid campaign in the entire account. nonbrand_incorporation_target_uae_all2_search generated 10 SQL and maintained positive ROAS (1.03x) despite being a non-brand keyword campaign. Brand campaigns collectively drive 79 SQL at 2.45x ROAS — the account\'s revenue foundation.',
+    roas:'Brand dominates ROAS rankings. brand_all_search at 4.94x and brand_singapore_apac2 at 4.55x are exceptional. The APAC AU/KR/TH/MY campaign dropped from 7.72x to 2.94x — still positive, but worth investigating whether audience composition changed.',
+    poor:'No Brand campaigns qualify as poor ROAS at the campaign level. Some brand keywords have wasted spend (see keyword analysis) but at the campaign level, Brand is the strongest performing category.',
+  },
+  Competitors:{
+    sql:'incorporation_competitors_sg_search generated 9 SQL but at $1,219/SQL — expensive but relatively stable vs the prior period. The bigger issue is revenue: $1,309 revenue from 9 SQL implies a very low average deal value or long close time. Compare against the $5,660 revenue from 6 SQL in the prior period.',
+    roas:'No Competitors campaigns have positive ROAS in March. incorporation_competitors_sg_search dropped from 1.17x to 0.12x despite budget doubling. This is the most urgent strategic question: is competitor traffic genuinely less valuable, or is there a CRM attribution issue?',
+    poor:'incorporation_competitors_sg_search is the standout poor-ROAS campaign — $10,972 spent with only $1,309 revenue. Prior period generated $5,660 revenue from 60% less spend. Consider implementing a budget cap while investigating the revenue attribution gap.',
+  },
+  Secretary:{
+    sql:'secretary_general_sg_search generated 9 SQL at $917/SQL and 0.47x ROAS — improved from 0.12x ROAS in the prior period. Revenue grew from $572 to $3,879, suggesting improving close rates for Secretary leads. Still sub-1.0x ROAS, but trending in the right direction.',
+    roas:'No Secretary campaigns achieve ROAS > 1.0x currently. secretary_general_singapore_all_search dropped from 2.09x to 0.23x ROAS — a significant decline worth investigating (revenue attribution or seasonality). The Secretary category may require a longer attribution window given complex sales cycles.',
+    poor:'secretary_general_singapore_my_search ($1,154, 0 SQL, 0 revenue) has been consistently poor — no SQL generated in either period. Consider pausing this campaign and reallocating budget to the main secretary_general_sg_search campaign which is showing improvement.',
+  },
+  Indonesia:{
+    sql:'indonesia_gtm_singapore_search generated 3 SQL at $1,770/SQL in March, up from $1,078/SQL in the prior period. No revenue attributed in March despite 3 SQL — this could reflect attribution lag or deals not yet closing. Compared to $1,012 revenue from 4 SQL in the prior period, this needs monitoring.',
+    roas:'Indonesia shows 0 ROAS in March with $5.3K spent. This is a significant drop from the prior period. Revenue attribution lag is the most likely explanation given the SQL count, but if there\'s still 0 revenue in April, the targeting or offer alignment should be reviewed.',
+    poor:'indonesia_gtm_singapore_search is the only Indonesia campaign with meaningful spend, and it has 0 ROAS in March. The CPC data from the keyword report shows several keywords at $40–$117 CPC with no conversions — these bid levels need immediate review.',
+  },
+};
+
+function roasBar(r){
+  if(!r||r===0) return '<span style="color:var(--muted)">—</span>';
+  const pct=Math.min(r/5*100,100);
+  const cls=r>=1?'rb-good':r>=0.5?'rb-med':'rb-bad';
+  const color=r>=1?'var(--green)':r>=0.5?'var(--amber)':'var(--red)';
+  return `<div class="roasbar"><span style="color:${color};font-weight:600">${r}x</span><div class="roasbar-track"><div class="roasbar-fill ${cls}" style="width:${pct}%"></div></div></div>`;
+}
+function roasC(r){return r>=1?'roi-g':r>=0.5?'roi-m':r>0?'roi-b':'roi-n'}
+function roiTxt(v){
+  if(v==null||isNaN(v)||v===undefined)return'<span class="roi-n">—</span>';
+  const cls=v>=0?'roi-g':v>=-50?'roi-m':'roi-b';
+  return`<span class="${cls}">${v>0?'+':''}${v}%</span>`;
+}
+
+// Render category revenue table
+function renderCatRev(){
+  const body=document.getElementById('catRevBody');
+  const cats=['Incorporation','Brand','Competitors','Secretary','Indonesia','Accounting'];
+  body.innerHTML=cats.map(cat=>{
+    const d=revCatSummary[cat];
+    const f=d.feb,m=d.mar;
+    const sqlD=f.sql>0?Math.round((m.sql-f.sql)/f.sql*100):null;
+    const sqlBadge=sqlD!==null?(sqlD>=0?`<span class="delta d-up">↑ +${sqlD}%</span>`:`<span class="delta d-dn">↓ ${sqlD}%</span>`):'<span class="delta d-new">NEW</span>';
+    return`<tr>
+      <td>${pill(cat)}</td>
+      <td class="tr">${f.sql}</td><td class="tr" style="font-weight:500">${m.sql}</td>
+      <td class="tr">${sqlBadge}</td>
+      <td class="tr">$${(f.revenue/1000).toFixed(0)}K</td>
+      <td class="tr" style="font-weight:500">$${(m.revenue/1000).toFixed(0)}K</td>
+      <td class="tr">${roasBar(m.roas)}</td>
+      <td class="tr" style="display:flex;justify-content:flex-end">${roasBar(m.roas)}</td>
+      <td class="tr">${m.csql>0?'$'+m.csql.toLocaleString():'<span style="color:var(--muted)">—</span>'}</td>
+    </tr>`;
+  }).join('');
+}
+
+function revFilter(r){
+  document.querySelectorAll('#revCatTabs .tab').forEach(t=>t.classList.toggle('active',t.dataset.r===r));
+  
+  const sq=r==='all'?topSqlData:topSqlData.filter(x=>x.cat===r);
+  document.getElementById('topSqlBody').innerHTML=sq.length?sq.map(x=>{
+    const roasDelta=x.feb_roas>0?(x.mar_roas>x.feb_roas?`<span style="color:var(--green);font-size:11px">↑ was ${x.feb_roas}x</span>`:`<span style="color:var(--amber);font-size:11px">↓ was ${x.feb_roas}x</span>`):'<span style="color:var(--accent);font-size:11px">NEW</span>';
+    return`<tr>
+      <td><div style="font-size:12px">${x.campaign}</div><div style="font-size:11px;margin-top:1px">${roasDelta}</div></td>
+      <td>${pill(x.cat)}</td>
+      <td class="tr" style="color:var(--green);font-weight:600">${x.mar_sql}</td>
+      <td class="tr">$${x.mar_revenue.toLocaleString()}</td>
+      <td class="tr">${roasBar(x.mar_roas)}</td>
+      <td class="tr">${roiTxt(x.mar_roi)}</td>
+      <td class="tr">${x.mar_csql?'$'+x.mar_csql.toLocaleString():'—'}</td>
+      <td class="tr">${x.mar_leads}</td>
+      <td class="tr">${x.mar_clients}</td>
+    </tr>`;
+  }).join(''):'<tr><td colspan="9" style="padding:20px;text-align:center;color:var(--muted)">No data</td></tr>';
+
+  const ro=r==='all'?topRoasData:topRoasData.filter(x=>x.cat===r);
+  document.getElementById('topRoasBody').innerHTML=ro.length?ro.map(x=>{
+    return`<tr>
+      <td><div style="font-size:12px">${x.campaign}</div></td>
+      <td>${pill(x.cat)}</td>
+      <td class="tr">${roasBar(x.mar_roas)}</td>
+      <td class="tr" style="color:var(--green);font-weight:500">$${x.mar_revenue.toLocaleString()}</td>
+      <td class="tr">$${x.mar_cost.toLocaleString()}</td>
+      <td class="tr">${roiTxt(x.mar_roi)}</td>
+      <td class="tr">${x.mar_sql}</td>
+      <td class="tr">${x.mar_clients}</td>
+    </tr>`;
+  }).join(''):'<tr><td colspan="8" style="padding:20px;text-align:center;color:var(--muted)">No data</td></tr>';
+
+  const pr=r==='all'?poorRoasData:poorRoasData.filter(x=>x.cat===r);
+  document.getElementById('poorRoasBody').innerHTML=pr.length?pr.map(x=>{
+    const febRoasTxt=x.feb_roas>0?`<span style="color:var(--amber)">${x.feb_roas}x</span>`:'<span style="color:var(--muted)">—</span>';
+    return`<tr>
+      <td><div style="font-size:12px">${x.campaign}</div></td>
+      <td>${pill(x.cat)}</td>
+      <td class="tr" style="color:var(--red);font-weight:600">$${x.mar_cost.toLocaleString()}</td>
+      <td class="tr">$${x.mar_revenue.toLocaleString()}</td>
+      <td class="tr">${x.mar_roas>0?roasBar(x.mar_roas):'<span style="color:var(--red)">0x</span>'}</td>
+      <td class="tr">${roiTxt(x.mar_roi)}</td>
+      <td class="tr">${x.mar_sql}</td>
+      <td class="tr">${febRoasTxt}</td>
+    </tr>`;
+  }).join(''):'<tr><td colspan="8" style="padding:20px;text-align:center;color:var(--muted)">No poor ROAS campaigns in this category 👍</td></tr>';
+
+  const ins=revIns[r]||revIns.all;
+  document.getElementById('topSqlTxt').innerHTML=ins.sql;
+  document.getElementById('topRoasTxt').innerHTML=ins.roas;
+  document.getElementById('poorRoasTxt').innerHTML=ins.poor;
+}
+
+function copyPrompt(){
+  const txt=document.getElementById('v0PromptText').innerText;
+  navigator.clipboard.writeText(txt).then(()=>{
+    const btn=document.querySelector('.v0-copy-btn');
+    btn.textContent='Copied!';
+    setTimeout(()=>btn.textContent='Copy Prompt',2000);
+  });
+}
+
+// Fix category table to not double-render roas bar
+document.getElementById('catRevBody') && (() => {
+  const cats=['Incorporation','Brand','Competitors','Secretary','Indonesia','Accounting'];
+  document.getElementById('catRevBody').innerHTML=cats.map(cat=>{
+    const d=revCatSummary[cat];
+    const f=d.feb,m=d.mar;
+    const sqlD=f.sql>0?Math.round((m.sql-f.sql)/f.sql*100):null;
+    const sqlBadge=sqlD!==null?(sqlD>=0?`<span class="delta d-up">↑ +${sqlD}%</span>`:`<span class="delta d-dn">↓ ${sqlD}%</span>`):'<span class="delta d-new">NEW</span>';
+    const rB=m.roas>=1?'rb-good':m.roas>=0.5?'rb-med':'rb-bad';
+    const rColor=m.roas>=1?'var(--green)':m.roas>=0.5?'var(--amber)':m.roas>0?'var(--red)':'var(--muted)';
+    const pct=m.roas>0?Math.min(m.roas/5*100,100):0;
+    const roasCell=m.roas>0?`<div style="display:flex;align-items:center;gap:8px"><span style="color:${rColor};font-weight:600;min-width:40px">${m.roas}x</span><div class="roasbar-track"><div class="roasbar-fill ${rB}" style="width:${pct}%"></div></div></div>`:'<span style="color:var(--muted)">—</span>';
+    return`<tr>
+      <td>${pill(cat)}</td>
+      <td class="tr">${f.sql}</td><td class="tr" style="font-weight:500">${m.sql}</td>
+      <td class="tr">${sqlBadge}</td>
+      <td class="tr">$${(f.revenue/1000).toFixed(0)}K</td>
+      <td class="tr" style="font-weight:500">$${(m.revenue/1000).toFixed(0)}K</td>
+      <td>${roasCell}</td>
+      <td class="tr">${m.csql>0?'$'+Math.round(m.csql).toLocaleString():'<span style="color:var(--muted)">—</span>'}</td>
+    </tr>`;
+  }).join('');
+})();
+
+revFilter('all');
+</script>
+
+
+</div>
+<script>
+// ═══════════════════════════════════════════════════════════
+// CLIENT-SIDE FILE PROCESSOR
+// Parses XLSX + 2x CSV files, computes all dashboard data,
+// injects it into the dashboard, and shows it.
+// ═══════════════════════════════════════════════════════════
+
+const fileState = { file1: null, file2: null, file3: null };
+
+function handleDrop(e, fileId) {
+  e.preventDefault();
+  document.getElementById(fileId.replace('file','zone')).classList.remove('drag-over');
+  const file = e.dataTransfer.files[0];
+  if (!file) return;
+  const fakeInput = { files: [file] };
+  const ext = fileId === 'file1' ? 'xlsx' : 'csv';
+  handleFile(fakeInput, fileId, ext);
+}
+
+function handleFile(input, fileId, expectedExt) {
+  const file = input.files[0];
+  if (!file) return;
+  const ext = file.name.split('.').pop().toLowerCase();
+  if (ext !== expectedExt) {
+    setStatus(`Wrong file type for ${fileId} — expected .${expectedExt}`);
+    return;
+  }
+  fileState[fileId] = file;
+  const zoneNum = fileId.replace('file','');
+  const zone = document.getElementById('zone' + zoneNum);
+  const label = document.getElementById('file' + zoneNum + 'label');
+  zone.classList.add('done');
+  label.textContent = file.name;
+  checkAllReady();
+}
+
+function checkAllReady() {
+  const allReady = fileState.file1 && fileState.file2 && fileState.file3;
+  const btn = document.getElementById('generateBtn');
+  btn.disabled = !allReady;
+  btn.style.opacity = allReady ? '1' : '0.4';
+  btn.style.cursor = allReady ? 'pointer' : 'not-allowed';
+  if (allReady) setStatus('All files ready — click Generate Report');
+}
+
+function setStatus(msg) {
+  document.getElementById('uploadStatus').textContent = msg;
+}
+
+function setProcessingStep(msg) {
+  document.getElementById('processingStep').textContent = msg;
+}
+
+async function generateReport() {
+  const overlay = document.getElementById('processingOverlay');
+  overlay.style.display = 'flex';
+
+  try {
+    setProcessingStep('Reading keyword report…');
+    await sleep(100);
+    const xlsxData = await readFileAsArrayBuffer(fileState.file1);
+    const { feb, mar } = parseKeywordXLSX(xlsxData);
+
+    setProcessingStep('Reading CPL data…');
+    await sleep(100);
+    const csv1Text = await readFileAsText(fileState.file2);
+    const csv2Text = await readFileAsText(fileState.file3);
+    const prevCPL = parseCSV(csv1Text);
+    const currCPL = parseCSV(csv2Text);
+
+    setProcessingStep('Computing MoM metrics…');
+    await sleep(100);
+    const kwData = computeKeywordData(feb, mar);
+
+    setProcessingStep('Computing revenue & ROAS…');
+    await sleep(100);
+    const revenueData = computeRevenueData(prevCPL, currCPL);
+
+    setProcessingStep('Rendering dashboard…');
+    await sleep(100);
+    injectDataAndRender(kwData, revenueData);
+
+  } catch(e) {
+    overlay.style.display = 'none';
+    setStatus('Error: ' + e.message);
+    console.error(e);
+  }
+}
+
+function sleep(ms) { return new Promise(r => setTimeout(r, ms)); }
+
+function readFileAsArrayBuffer(file) {
+  return new Promise((res, rej) => {
+    const reader = new FileReader();
+    reader.onload = e => res(e.target.result);
+    reader.onerror = rej;
+    reader.readAsArrayBuffer(file);
+  });
+}
+
+function readFileAsText(file) {
+  return new Promise((res, rej) => {
+    const reader = new FileReader();
+    reader.onload = e => res(e.target.result);
+    reader.onerror = rej;
+    reader.readAsText(file);
+  });
+}
+
+// ─── XLSX PARSING ────────────────────────────────────────────
+function parseKeywordXLSX(buffer) {
+  const workbook = XLSX.read(buffer, { type: 'array' });
+  const sheets = workbook.SheetNames;
+
+  // Find Feb and Mar sheets
+  const febSheet = sheets.find(s => /feb/i.test(s));
+  const marSheet = sheets.find(s => /mar/i.test(s));
+  if (!febSheet || !marSheet) throw new Error('Could not find Feb/Mar sheets in XLSX. Sheet names found: ' + sheets.join(', '));
+
+  return {
+    feb: parseKeywordSheet(workbook.Sheets[febSheet]),
+    mar: parseKeywordSheet(workbook.Sheets[marSheet])
+  };
+}
+
+function parseKeywordSheet(ws) {
+  const rows = XLSX.utils.sheet_to_json(ws, { header: 1, defval: '' });
+  // Find header row (contains "Keyword status")
+  let headerIdx = rows.findIndex(r => r[0] === 'Keyword status');
+  if (headerIdx === -1) headerIdx = rows.findIndex(r => String(r[0]).toLowerCase().includes('keyword status'));
+  if (headerIdx === -1) throw new Error('Could not find "Keyword status" header row');
+
+  const headers = rows[headerIdx];
+  const data = [];
+  for (let i = headerIdx + 1; i < rows.length; i++) {
+    const row = rows[i];
+    if (!row[0] && !row[1]) continue; // skip empty rows
+    const record = {};
+    headers.forEach((h, j) => { if (h) record[h] = row[j] ?? ''; });
+    data.push(record);
+  }
+  return data;
+}
+
+// ─── CSV PARSING ──────────────────────────────────────────────
+function parseCSV(text) {
+  const result = Papa.parse(text, { header: true, skipEmptyLines: true });
+  return result.data;
+}
+
+// ─── HELPERS ─────────────────────────────────────────────────
+function safeNum(v) {
+  if (v == null || v === '' || v === '--' || v === 'None') return 0;
+  return parseFloat(String(v).replace(/[$,%]/g, '').replace(/,/g, '')) || 0;
+}
+
+function categorize(campaign) {
+  if (!campaign || campaign === '--') return null;
+  const c = String(campaign).toLowerCase();
+  if (c.includes('brand')) return 'Brand';
+  if (c.includes('accounting')) return 'Accounting';
+  if (c.includes('secretary')) return 'Secretary';
+  if (c.includes('competitor') || c.includes('sleek')) return 'Competitors';
+  if (c.includes('incorporation') || c.includes('performance_max_incorp')) return 'Incorporation';
+  if (c.includes('indonesia')) return 'Indonesia';
+  return null;
+}
+
+const CAT_ORDER = ['Incorporation','Brand','Competitors','Secretary','Indonesia','Accounting'];
+
+// ─── KEYWORD DATA COMPUTATION ────────────────────────────────
+function computeKeywordData(feb, mar) {
+  // Filter out aggregate rows (campaign == '--')
+  const febClean = feb.filter(r => categorize(r['Campaign']));
+  const marClean = mar.filter(r => categorize(r['Campaign']));
+
+  // Active keywords (impr > 0) - keyed by kw+campaign+match
+  const makeKey = r => `${r['Keyword']}|${r['Campaign']}|${r['Match type']}`;
+  const febActive = new Map();
+  const marActive = new Map();
+  febClean.forEach(r => { if (safeNum(r['Impr.']) > 0) febActive.set(makeKey(r), r); });
+  marClean.forEach(r => { if (safeNum(r['Impr.']) > 0) marActive.set(makeKey(r), r); });
+
+  // New KWs: in Mar but not in Feb
+  const newKws = [];
+  marActive.forEach((r, k) => {
+    if (!febActive.has(k)) {
+      const cat = categorize(r['Campaign']);
+      newKws.push({ kw: r['Keyword'], campaign: r['Campaign'], match: r['Match type'],
+        mar_impr: safeNum(r['Impr.']), mar_cost: safeNum(r['Cost']), mar_conv: safeNum(r['Conversions']), cat });
+    }
+  });
+
+  // Paused KWs: in Feb but not in Mar
+  const pausedKwsByCat = {};
+  febActive.forEach((r, k) => {
+    if (!marActive.has(k)) {
+      const cat = categorize(r['Campaign']);
+      if (!cat) return;
+      if (!pausedKwsByCat[cat]) pausedKwsByCat[cat] = [];
+      pausedKwsByCat[cat].push({
+        kw: r['Keyword'], campaign: r['Campaign'], match: r['Match type'],
+        feb_impr: safeNum(r['Impr.']), feb_cost: safeNum(r['Cost']), feb_conv: safeNum(r['Conversions']),
+        alert: safeNum(r['Conversions']) > 0
+      });
+    }
+  });
+  // Sort paused by feb_cost desc, limit 8 per cat
+  Object.keys(pausedKwsByCat).forEach(cat => {
+    pausedKwsByCat[cat] = pausedKwsByCat[cat].sort((a,b) => b.feb_cost - a.feb_cost).slice(0, 8);
+  });
+
+  // New KWs by cat, sorted by mar_impr
+  const newKwsByCat = {};
+  newKws.forEach(k => {
+    if (!newKwsByCat[k.cat]) newKwsByCat[k.cat] = [];
+    newKwsByCat[k.cat].push(k);
+  });
+  Object.keys(newKwsByCat).forEach(cat => {
+    newKwsByCat[cat] = newKwsByCat[cat].sort((a,b) => b.mar_impr - a.mar_impr).slice(0, 8);
+  });
+
+  // Top performing KWs in Mar (by conversions)
+  const topKwsByCat = {};
+  marActive.forEach(r => {
+    const cat = categorize(r['Campaign']);
+    if (!cat) return;
+    const conv = safeNum(r['Conversions']);
+    if (conv <= 0) return;
+    if (!topKwsByCat[cat]) topKwsByCat[cat] = [];
+    topKwsByCat[cat].push({ kw: r['Keyword'], campaign: r['Campaign'],
+      conv: Math.round(conv * 10)/10, cost: Math.round(safeNum(r['Cost']) * 100)/100,
+      impr: Math.round(safeNum(r['Impr.'])), cpc: Math.round(safeNum(r['Avg. CPC']) * 100)/100 });
+  });
+  Object.keys(topKwsByCat).forEach(cat => {
+    topKwsByCat[cat] = topKwsByCat[cat].sort((a,b) => b.conv - a.conv).slice(0, 10);
+  });
+
+  // Poor performing KWs in Mar (cost > 50, conv = 0)
+  const poorKwsByCat = {};
+  marActive.forEach(r => {
+    const cat = categorize(r['Campaign']);
+    if (!cat) return;
+    const cost = safeNum(r['Cost']);
+    const conv = safeNum(r['Conversions']);
+    if (cost <= 50 || conv > 0) return;
+    if (!poorKwsByCat[cat]) poorKwsByCat[cat] = [];
+    poorKwsByCat[cat].push({ kw: r['Keyword'], campaign: r['Campaign'],
+      cost: Math.round(cost * 100)/100, impr: Math.round(safeNum(r['Impr.'])),
+      cpc: Math.round(safeNum(r['Avg. CPC']) * 100)/100 });
+  });
+  Object.keys(poorKwsByCat).forEach(cat => {
+    poorKwsByCat[cat] = poorKwsByCat[cat].sort((a,b) => b.cost - a.cost).slice(0, 10);
+  });
+
+  // Campaign-level aggregates
+  const campAgg = (rows) => {
+    const agg = {};
+    rows.forEach(r => {
+      const c = r['Campaign'];
+      if (!categorize(c)) return;
+      if (!agg[c]) agg[c] = { cost:0, impr:0, clicks:0, conv:0, cat: categorize(c) };
+      agg[c].cost += safeNum(r['Cost']);
+      agg[c].impr += safeNum(r['Impr.']);
+      agg[c].clicks += safeNum(r['Clicks']);
+      agg[c].conv += safeNum(r['Conversions']);
+    });
+    return agg;
+  };
+  const febCamp = campAgg(febClean);
+  const marCamp = campAgg(marClean);
+
+  // Spend by category
+  const spendByCat = {};
+  CAT_ORDER.forEach(cat => {
+    let fs = 0, ms = 0, fi = 0, mi = 0;
+    Object.entries(febCamp).forEach(([c, d]) => { if (d.cat === cat) { fs += d.cost; fi += d.impr; } });
+    Object.entries(marCamp).forEach(([c, d]) => { if (d.cat === cat) { ms += d.cost; mi += d.impr; } });
+    spendByCat[cat] = { feb: Math.round(fs), mar: Math.round(ms),
+      diff: Math.round(ms - fs), pct: fs > 0 ? Math.round((ms-fs)/fs*100*10)/10 : 0 };
+  });
+
+  // KW counts
+  const febKwSet = new Map();
+  const marKwSet = new Map();
+  febClean.forEach(r => { const cat = categorize(r['Campaign']); if (cat) { if (!febKwSet.has(cat)) febKwSet.set(cat, new Set()); febKwSet.get(cat).add(r['Keyword']); } });
+  marClean.forEach(r => { const cat = categorize(r['Campaign']); if (cat) { if (!marKwSet.has(cat)) marKwSet.set(cat, new Set()); marKwSet.get(cat).add(r['Keyword']); } });
+
+  // Top/Poor/New/Paused campaigns
+  const allCamps = new Set([...Object.keys(febCamp), ...Object.keys(marCamp)]);
+  const campList = [];
+  allCamps.forEach(c => {
+    const f = febCamp[c] || { cost:0, impr:0, clicks:0, conv:0 };
+    const m = marCamp[c] || { cost:0, impr:0, clicks:0, conv:0 };
+    const cat = categorize(c);
+    if (!cat) return;
+    campList.push({ campaign: c, cat,
+      feb_cost: Math.round(f.cost), mar_cost: Math.round(m.cost),
+      feb_conv: Math.round(f.conv * 10)/10, mar_conv: Math.round(m.conv * 10)/10,
+      feb_impr: Math.round(f.impr), mar_impr: Math.round(m.impr),
+      feb_clicks: Math.round(f.clicks), mar_clicks: Math.round(m.clicks),
+      cpa: m.conv > 0 ? Math.round(m.cost/m.conv) : null,
+      ctr: m.impr > 0 ? Math.round(m.clicks/m.impr*1000)/10 : 0,
+      is_new: f.impr === 0 && m.impr > 0
+    });
+  });
+
+  const topCamps = campList.filter(c => c.mar_conv > 0).sort((a,b) => b.mar_conv - a.mar_conv).slice(0, 10);
+  const poorCamps = campList.filter(c => c.mar_cost > 100 && c.mar_conv === 0).sort((a,b) => b.mar_cost - a.mar_cost).slice(0, 8);
+  const newCamps = campList.filter(c => c.is_new && c.mar_impr > 0).sort((a,b) => b.mar_cost - a.mar_cost);
+
+  // Overall KPIs
+  let febTotalSpend = 0, marTotalSpend = 0;
+  Object.values(febCamp).forEach(d => febTotalSpend += d.cost);
+  Object.values(marCamp).forEach(d => marTotalSpend += d.cost);
+
+  const febActiveCamps = Object.values(febCamp).filter(d => d.impr > 0).length;
+  const marActiveCamps = Object.values(marCamp).filter(d => d.impr > 0).length;
+
+  const febActiveKwCount = febActive.size;
+  const marActiveKwCount = marActive.size;
+
+  const newKwCount = {};
+  const pausedKwCount = {};
+  CAT_ORDER.forEach(cat => {
+    newKwCount[cat] = (newKwsByCat[cat] || []).length;
+    pausedKwCount[cat] = (pausedKwsByCat[cat] || []).length;
+  });
+
+  return {
+    kpis: {
+      febSpend: Math.round(febTotalSpend), marSpend: Math.round(marTotalSpend),
+      febCamps: febActiveCamps, marCamps: marActiveCamps,
+      febKws: febActiveKwCount, marKws: marActiveKwCount,
+      newKws: newKws.length, pausedKws: febActive.size - marActive.size > 0 ? febActive.size - marActive.size : 0
+    },
+    spendByCat,
+    topCamps, poorCamps, newCamps,
+    topKwsByCat, poorKwsByCat,
+    pausedKwsByCat, newKwsByCat,
+    newKwCount, pausedKwCount
+  };
+}
+
+// ─── REVENUE DATA COMPUTATION ────────────────────────────────
+function computeRevenueData(prevRows, currRows) {
+  const cleanRow = (r) => {
+    const cost = safeNum(r['Cost']);
+    const revenue = safeNum(r['Total Revenue from Paid']);
+    const sql = parseInt(r['SQL from Paid']) || 0;
+    const leads = parseInt(r['Leads from Paid']) || 0;
+    const clients = parseInt(r['Clients from Paid']) || 0;
+    const roi = safeNum(r['ROI']);
+    const roas = cost > 0 && revenue > 0 ? Math.round(revenue/cost * 100)/100 : 0;
+    return { campaign: r['Campaign'], cat: categorize(r['Campaign']),
+      cost: Math.round(cost * 100)/100, revenue: Math.round(revenue * 100)/100,
+      sql, leads, clients, roi, roas };
+  };
+
+  const isTest = r => String(r['Is Test Campaign (Yes / No)'] || '').toLowerCase().trim() === 'yes';
+
+  const prev = prevRows.filter(r => !isTest(r) && categorize(r['Campaign'])).map(cleanRow);
+  const curr = currRows.filter(r => !isTest(r) && categorize(r['Campaign'])).map(cleanRow);
+
+  const agg = (rows) => {
+    const map = {};
+    rows.forEach(r => {
+      if (!r.cat) return;
+      if (!map[r.campaign]) map[r.campaign] = { ...r };
+      else {
+        map[r.campaign].cost += r.cost;
+        map[r.campaign].revenue += r.revenue;
+        map[r.campaign].sql += r.sql;
+        map[r.campaign].leads += r.leads;
+        map[r.campaign].clients += r.clients;
+      }
+    });
+    Object.values(map).forEach(r => {
+      r.roas = r.cost > 0 && r.revenue > 0 ? Math.round(r.revenue/r.cost * 100)/100 : 0;
+      r.csql = r.sql > 0 ? Math.round(r.cost/r.sql) : 0;
+    });
+    return map;
+  };
+
+  const prevMap = agg(prev);
+  const currMap = agg(curr);
+
+  // Summary
+  const sumMap = (map) => {
+    let cost=0,rev=0,sql=0,leads=0,clients=0;
+    Object.values(map).forEach(r => { cost+=r.cost; rev+=r.revenue; sql+=r.sql; leads+=r.leads; clients+=r.clients; });
+    return { cost: Math.round(cost), revenue: Math.round(rev), sql, leads, clients,
+      roas: cost > 0 && rev > 0 ? Math.round(rev/cost * 100)/100 : 0,
+      cpl: leads > 0 ? Math.round(cost/leads) : 0,
+      csql: sql > 0 ? Math.round(cost/sql) : 0 };
+  };
+
+  const summary = { feb: sumMap(prevMap), mar: sumMap(currMap) };
+
+  // Cat summary
+  const catSummary = {};
+  CAT_ORDER.forEach(cat => {
+    const pRows = Object.values(prevMap).filter(r => r.cat === cat);
+    const cRows = Object.values(currMap).filter(r => r.cat === cat);
+    const catAgg = (rows) => {
+      let cost=0,rev=0,sql=0,leads=0,clients=0;
+      rows.forEach(r => { cost+=r.cost; rev+=r.revenue; sql+=r.sql; leads+=r.leads; clients+=r.clients; });
+      return { cost:Math.round(cost), revenue:Math.round(rev), sql, leads, clients,
+        roas: cost>0&&rev>0 ? Math.round(rev/cost*100)/100 : 0,
+        csql: sql>0 ? Math.round(cost/sql) : 0 };
+    };
+    catSummary[cat] = { feb: catAgg(pRows), mar: catAgg(cRows) };
+  });
+
+  // Top SQL
+  const allCampKeys = new Set([...Object.keys(prevMap), ...Object.keys(currMap)]);
+  const merged = [];
+  allCampKeys.forEach(c => {
+    const p = prevMap[c] || {};
+    const m = currMap[c] || {};
+    const cat = p.cat || m.cat;
+    if (!cat) return;
+    merged.push({
+      campaign: c, cat,
+      feb_sql: p.sql || 0, mar_sql: m.sql || 0,
+      feb_revenue: p.revenue || 0, mar_revenue: m.revenue || 0,
+      feb_roas: p.roas || 0, mar_roas: m.roas || 0,
+      feb_cost: p.cost || 0, mar_cost: m.cost || 0,
+      mar_leads: m.leads || 0, mar_clients: m.clients || 0,
+      mar_csql: m.csql || 0, mar_roi: m.roi || null
+    });
+  });
+
+  const topSql = merged.filter(r => r.mar_sql > 0).sort((a,b) => b.mar_sql - a.mar_sql).slice(0, 12);
+  const topRoas = merged.filter(r => r.mar_cost > 200 && r.mar_roas > 0).sort((a,b) => b.mar_roas - a.mar_roas).slice(0, 10);
+  const poorRoas = merged.filter(r => r.mar_cost > 300 && r.mar_roas < 0.2).sort((a,b) => b.mar_cost - a.mar_cost).slice(0, 8);
+
+  return { summary, catSummary, topSql, topRoas, poorRoas };
+}
+
+// ─── INJECT DATA AND RENDER ───────────────────────────────────
+function injectDataAndRender(kw, rev) {
+  // Update KPI cards
+  const { kpis, spendByCat, newKwCount, pausedKwCount } = kw;
+
+  // KPI 1 - Spend
+  const spendPct = kpis.febSpend > 0 ? Math.round((kpis.marSpend - kpis.febSpend) / kpis.febSpend * 100) : 0;
+  const marSpendK = kpis.marSpend > 999 ? '$' + Math.round(kpis.marSpend/1000) + 'K' : '$' + kpis.marSpend;
+  document.querySelector('.kpi:nth-child(1) .kpi-main').textContent = marSpendK;
+  document.querySelector('.kpi:nth-child(1) .kpi-badge').textContent = `↑ +${spendPct}%`;
+  document.querySelector('.kpi:nth-child(1) .kpi-sub').innerHTML =
+    `<span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb $${kpis.febSpend.toLocaleString()}</span>
+     <span><span class="dot" style="background:var(--accent)"></span>Mar $${kpis.marSpend.toLocaleString()}</span>`;
+
+  // KPI 2 - Campaigns
+  const campDiff = kpis.marCamps - kpis.febCamps;
+  const campPct = kpis.febCamps > 0 ? Math.round((kpis.marCamps - kpis.febCamps) / kpis.febCamps * 100) : 0;
+  document.querySelector('.kpi:nth-child(2) .kpi-main').textContent = kpis.marCamps;
+  document.querySelector('.kpi:nth-child(2) .kpi-badge').textContent = campDiff > 0 ? `↑ +${campPct}%` : `${campPct}%`;
+  document.querySelector('.kpi:nth-child(2) .kpi-sub').innerHTML =
+    `<span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb ${kpis.febCamps}</span>
+     <span><span class="dot" style="background:var(--green)"></span>Mar ${kpis.marCamps}</span>
+     <span>+${campDiff} new · 0 paused</span>`;
+
+  // KPI 3 - Keywords
+  const kwPct = kpis.febKws > 0 ? Math.round((kpis.marKws - kpis.febKws) / kpis.febKws * 100 * 10) / 10 : 0;
+  document.querySelector('.kpi:nth-child(3) .kpi-main').textContent = kpis.marKws;
+  document.querySelector('.kpi:nth-child(3) .kpi-badge').textContent = `↑ +${kwPct}%`;
+  document.querySelector('.kpi:nth-child(3) .kpi-sub').innerHTML =
+    `<span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb ${kpis.febKws}</span>
+     <span><span class="dot" style="background:var(--purple)"></span>Mar ${kpis.marKws}</span>
+     <span>+${kw.newCamps.length ? kpis.marKws - kpis.febKws : kw.newCamps.length} new</span>`;
+
+  // Update category table
+  const catBody = document.querySelector('.sec table tbody') || document.querySelector('table tbody');
+  // Find the spend-by-cat table (first table in document)
+  const allTables = document.querySelectorAll('table');
+  // The category table is the first table with 8 columns
+  let catTable = null;
+  allTables.forEach(t => { if (t.querySelectorAll('th').length >= 7 && !catTable) catTable = t; });
+  if (catTable) {
+    const tbody = catTable.querySelector('tbody');
+    if (tbody) {
+      tbody.innerHTML = CAT_ORDER.map(cat => {
+        const d = spendByCat[cat] || { feb:0, mar:0, diff:0, pct:0 };
+        const pct = d.mar > 0 ? Math.round(d.mar / Object.values(spendByCat).reduce((a,b) => a + b.mar, 0) * 100) : 0;
+        const delta = d.pct > 5 ? `<span class="delta d-up">↑ +${d.pct}%</span>` : d.pct < -5 ? `<span class="delta d-dn">↓ ${d.pct}%</span>` : `<span class="delta d-fl">≈ flat</span>`;
+        const CC = {Brand:'p-brand',Incorporation:'p-incorp',Secretary:'p-sec',Competitors:'p-comp',Accounting:'p-acc',Indonesia:'p-indo'};
+        return `<tr>
+          <td><span class="pill ${CC[cat]||''}">${cat}</span></td>
+          <td class="tr">$${(d.feb).toLocaleString()}</td>
+          <td class="tr" style="font-weight:500">$${(d.mar).toLocaleString()}</td>
+          <td class="tr">${delta}</td>
+          <td><div style="display:flex;align-items:center;gap:8px"><div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div><span style="font-size:11px;color:var(--muted)">${pct}%</span></div></td>
+          <td class="tr">${kw.topKwsByCat[cat] ? Object.values(kw.topKwsByCat[cat]).flat().length + (kw.poorKwsByCat[cat] || []).length : 0}</td>
+          <td class="tr" style="color:var(--green)">+${newKwCount[cat] || 0}</td>
+          <td class="tr" style="color:var(--amber)">−${pausedKwCount[cat] || 0}</td>
+        </tr>`;
+      }).join('');
+    }
+  }
+
+  // Update JS data variables for the existing render functions
+  window.topCamps = kw.topCamps;
+  window.poorCamps = kw.poorCamps;
+  window.newCamps = kw.newCamps;
+  window.topKws = kw.topKwsByCat;
+  window.poorKws = kw.poorKwsByCat;
+  window.pausedKws = kw.pausedKwsByCat;
+
+  // Revenue section
+  window.revSummary = rev.summary;
+  window.revCatSummary = rev.catSummary;
+  window.topSqlData = rev.topSql;
+  window.topRoasData = rev.topRoas;
+  window.poorRoasData = rev.poorRoas;
+
+  // Update revenue KPI cards
+  const revKpis = document.querySelectorAll('.kpi-grid')[1];
+  if (revKpis) {
+    const cards = revKpis.querySelectorAll('.kpi');
+    if (cards[0]) {
+      const { feb, mar } = rev.summary;
+      const sqlPct = feb.sql > 0 ? Math.round((mar.sql - feb.sql)/feb.sql*100) : 0;
+      cards[0].querySelector('.kpi-main').textContent = mar.sql;
+      cards[0].querySelector('.kpi-badge').textContent = `↑ +${sqlPct}%`;
+      cards[0].querySelector('.kpi-sub').innerHTML = `<span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb 2025: ${feb.sql} SQL</span><span><span class="dot" style="background:var(--green)"></span>Mar 2026: ${mar.sql} SQL</span><span>Cost/SQL: $${mar.csql} ↓ from $${feb.csql}</span>`;
+    }
+    if (cards[1]) {
+      const { feb, mar } = rev.summary;
+      const revPct = feb.revenue > 0 ? Math.round((mar.revenue - feb.revenue)/feb.revenue*100) : 0;
+      const revK = mar.revenue > 999 ? '$' + Math.round(mar.revenue/1000) + 'K' : '$' + mar.revenue;
+      cards[1].querySelector('.kpi-main').textContent = revK;
+      cards[1].querySelector('.kpi-badge').textContent = `↑ +${revPct}%`;
+      cards[1].querySelector('.kpi-sub').innerHTML = `<span><span class="dot" style="background:rgba(79,125,243,.5)"></span>Feb 2025: $${feb.revenue.toLocaleString()}</span><span><span class="dot" style="background:var(--amber)"></span>Mar 2026: $${mar.revenue.toLocaleString()}</span>`;
+    }
+    if (cards[2]) {
+      const { feb, mar } = rev.summary;
+      cards[2].querySelector('.kpi-main').textContent = mar.roas + 'x';
+      cards[2].querySelector('.kpi-badge').textContent = `↑ from ${feb.roas}x`;
+    }
+  }
+
+  // Re-render dynamic sections
+  if (typeof cFilter === 'function') cFilter('all');
+  if (typeof kFilter === 'function') kFilter('all');
+  if (typeof revFilter === 'function') revFilter('all');
+  if (document.getElementById('catRevBody')) {
+    // Re-run the category rev table renderer
+    const cats = ['Incorporation','Brand','Competitors','Secretary','Indonesia','Accounting'];
+    document.getElementById('catRevBody').innerHTML = cats.map(cat => {
+      const d = rev.catSummary[cat];
+      if (!d) return '';
+      const f = d.feb, m = d.mar;
+      const sqlD = f.sql > 0 ? Math.round((m.sql - f.sql)/f.sql*100) : null;
+      const sqlBadge = sqlD !== null ? (sqlD >= 0 ? `<span class="delta d-up">↑ +${sqlD}%</span>` : `<span class="delta d-dn">↓ ${sqlD}%</span>`) : '<span class="delta d-new">NEW</span>';
+      const CC = {Brand:'p-brand',Incorporation:'p-incorp',Secretary:'p-sec',Competitors:'p-comp',Accounting:'p-acc',Indonesia:'p-indo'};
+      const rB = m.roas >= 1 ? 'rb-good' : m.roas >= 0.5 ? 'rb-med' : 'rb-bad';
+      const rColor = m.roas >= 1 ? 'var(--green)' : m.roas >= 0.5 ? 'var(--amber)' : m.roas > 0 ? 'var(--red)' : 'var(--muted)';
+      const pct = m.roas > 0 ? Math.min(m.roas/5*100, 100) : 0;
+      const roasCell = m.roas > 0 ? `<div style="display:flex;align-items:center;gap:8px"><span style="color:${rColor};font-weight:600;min-width:40px">${m.roas}x</span><div class="roasbar-track"><div class="roasbar-fill ${rB}" style="width:${pct}%"></div></div></div>` : '<span style="color:var(--muted)">—</span>';
+      return `<tr>
+        <td><span class="pill ${CC[cat]||''}">${cat}</span></td>
+        <td class="tr">${f.sql}</td><td class="tr" style="font-weight:500">${m.sql}</td>
+        <td class="tr">${sqlBadge}</td>
+        <td class="tr">$${Math.round(f.revenue/1000)}K</td>
+        <td class="tr" style="font-weight:500">$${Math.round(m.revenue/1000)}K</td>
+        <td>${roasCell}</td>
+        <td class="tr">${m.csql > 0 ? '$' + m.csql.toLocaleString() : '<span style="color:var(--muted)">—</span>'}</td>
+      </tr>`;
+    }).join('');
+  }
+
+  // Show dashboard, hide upload screen
+  document.getElementById('processingOverlay').style.display = 'none';
+  document.getElementById('uploadScreen').style.display = 'none';
+  document.getElementById('dashboardContent').style.display = 'block';
+  document.getElementById('resetBar').style.display = 'flex';
+  window.scrollTo(0, 0);
+}
+
+function resetToUpload() {
+  document.getElementById('uploadScreen').style.display = 'flex';
+  document.getElementById('dashboardContent').style.display = 'none';
+  document.getElementById('resetBar').style.display = 'none';
+  fileState.file1 = null; fileState.file2 = null; fileState.file3 = null;
+  ['1','2','3'].forEach(n => {
+    document.getElementById('zone'+n).classList.remove('done');
+    document.getElementById('file'+n).value = '';
+  });
+  document.getElementById('file1label').textContent = 'SG_Keyword_Report.xlsx · Feb & Mar sheets';
+  document.getElementById('file2label').textContent = 'CPL_per_Campaign_prev.csv';
+  document.getElementById('file3label').textContent = 'CPL_per_Campaign_current.csv';
+  const btn = document.getElementById('generateBtn');
+  btn.disabled = true; btn.style.opacity = '0.4'; btn.style.cursor = 'not-allowed';
+  setStatus('');
+  window.scrollTo(0,0);
+}
+
+</script>
+</body>
+</html>
